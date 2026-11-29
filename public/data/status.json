@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:01:39.720Z",
+  "updated": "2026-11-29T11:50:51.903Z",
   "startDate": "09-01",
   "dates": [
     "09-01",
@@ -126,16 +126,16 @@
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "gggggggggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggg",
-    "ChatGPT": "ygoyyggggyyggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggg",
-    "Codex": "gggyyggggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygg",
+    "OpenAI APIs": "ggggggggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggg",
+    "ChatGPT": "goyyggggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygygggg",
+    "Codex": "ggyyggggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyyggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "ggggggggggggggggggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "gggggggggggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
     "GitHub API": "ggggggggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggg",
     "Git Operations": "ggggggggggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggg",
-    "Actions": "ggggggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggg",
+    "Actions": "ggggggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggy",
     "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrgggggggggggggggggg",
     "Webhooks": "gggggggggggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggygggg",
     "Issues": "ggggggggggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrgggg",
@@ -2029,6 +2029,13 @@
         "majorMinutes": 0,
         "events": [
           "Investigating degraded experiences across GitHub products"
+        ]
+      },
+      "11-29": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Incident with Actions"
         ]
       }
     },
