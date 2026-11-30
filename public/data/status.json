@@ -1,8 +1,7 @@
 {
-  "updated": "2026-11-29T11:50:51.903Z",
-  "startDate": "09-01",
+  "updated": "2026-11-30T02:41:29.937Z",
+  "startDate": "09-02",
   "dates": [
-    "09-01",
     "09-02",
     "09-03",
     "09-04",
@@ -91,7 +90,8 @@
     "11-26",
     "11-27",
     "11-28",
-    "11-29"
+    "11-29",
+    "11-30"
   ],
   "currentStatus": {
     "claude.ai": "y",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "yoogggggggogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyy",
-    "Claude Code": "googggggggogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogg",
-    "platform.claude.com": "yyggggggggggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggogggggggggggggggg",
-    "Claude Cowork": "googgggggyyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogg",
+    "claude.ai": "oogggggggogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyy",
+    "Claude Code": "oogggggggogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggoggg",
+    "platform.claude.com": "yggggggggggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggg",
+    "Claude Cowork": "ooggggggyyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggoggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
     "OpenAI APIs": "ggggggggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggg",
-    "ChatGPT": "goyyggggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygygggg",
+    "ChatGPT": "goyyggggyyggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygygggg",
     "Codex": "ggyyggggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyyggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "gggggggggggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "ggggggggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggg",
-    "Git Operations": "ggggggggggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggg",
-    "Actions": "ggggggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggy",
-    "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrgggggggggggggggggg",
-    "Webhooks": "gggggggggggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggygggg",
-    "Issues": "ggggggggggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrgggg",
-    "Pull Requests": "ygggggggggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrgggg",
-    "Packages": "gggggggggggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggg",
-    "Pages": "ggggggggggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggg",
+    "GitHub API": "gggggggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggg",
+    "Git Operations": "gggggggggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggg",
+    "Actions": "gggggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyg",
+    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggg",
+    "Webhooks": "ggggggggggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggg",
+    "Issues": "gggggggggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggg",
+    "Pull Requests": "gggggggggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggg",
+    "Packages": "ggggggggggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggg",
+    "Pages": "gggggggggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggoggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ggygggggggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyygggg"
+    "Copilot AI Model Providers": "gygggggggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggg"
   },
   "uptime": {
     "claude.ai": 99.61,
@@ -361,10 +361,6 @@
     "09-03": [
       "Elevated errors across ChatGPT and Codex",
       "ChatGPT Work Mode High Error Rates"
-    ],
-    "09-01": [
-      "Elevated latency in the Responses API",
-      "Elevated errors in ChatGPT conversations for Free and Go plans"
     ]
   },
   "githubIncidents": {
@@ -577,14 +573,6 @@
       }
     },
     "claude.ai": {
-      "09-01": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Degraded performance on Claude for Microsoft Office 365",
-          "Degraded performance on platform.claude.com and Claude for Microsoft Office 365"
-        ]
-      },
       "09-02": {
         "partialMinutes": 27,
         "majorMinutes": 0,
@@ -817,6 +805,13 @@
         "events": [
           "Claude for Microsoft 365 add-in missing for some users"
         ]
+      },
+      "11-30": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Claude for Microsoft 365 add-in missing for some users"
+        ]
       }
     },
     "Claude Code": {
@@ -976,14 +971,6 @@
       }
     },
     "platform.claude.com": {
-      "09-01": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Delays in credit purchases",
-          "Degraded performance on platform.claude.com and Claude for Microsoft Office 365"
-        ]
-      },
       "09-02": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -1421,11 +1408,6 @@
           "Elevated errors across ChatGPT and Codex",
           "ChatGPT Work Mode High Error Rates"
         ]
-      },
-      "09-01": {
-        "titles": [
-          "Elevated latency in the Responses API"
-        ]
       }
     },
     "ChatGPT": {
@@ -1663,11 +1645,6 @@
         "titles": [
           "Elevated errors across ChatGPT and Codex",
           "ChatGPT Work Mode High Error Rates"
-        ]
-      },
-      "09-01": {
-        "titles": [
-          "Elevated errors in ChatGPT conversations for Free and Go plans"
         ]
       }
     },
@@ -2238,13 +2215,6 @@
       }
     },
     "Pull Requests": {
-      "09-01": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Delays in commit processing"
-        ]
-      },
       "09-13": {
         "partialMinutes": 0,
         "majorMinutes": 73,
