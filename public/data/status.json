@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-01T05:45:17.721Z",
-  "startDate": "09-03",
+  "updated": "2026-12-02T02:12:17.668Z",
+  "startDate": "09-04",
   "dates": [
-    "09-03",
     "09-04",
     "09-05",
     "09-06",
@@ -91,7 +90,8 @@
     "11-28",
     "11-29",
     "11-30",
-    "12-01"
+    "12-01",
+    "12-02"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,38 +119,38 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "ogggggggogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyyg",
-    "Claude Code": "ogggggggogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggg",
-    "platform.claude.com": "ggggggggggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggogggggggggggggggggg",
-    "Claude Cowork": "oggggggyyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggg",
+    "claude.ai": "gggggggogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygg",
+    "Claude Code": "gggggggogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggoggggg",
+    "platform.claude.com": "gggggggggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggg",
+    "Claude Cowork": "ggggggyyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggoggggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
     "OpenAI APIs": "ggggggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggg",
-    "ChatGPT": "yyggggyyggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggog",
+    "ChatGPT": "yyggggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoy",
     "Codex": "yyggggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "gggggggggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "ggggggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggg",
-    "Git Operations": "ggggggggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggg",
-    "Actions": "ggggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggygg",
-    "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrgggggggggggggggggggg",
-    "Webhooks": "gggggggggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggygggggg",
-    "Issues": "ggggggggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrgggggg",
-    "Pull Requests": "ggggggggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrgggggg",
-    "Packages": "gggggggggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggg",
-    "Pages": "ggggggggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggg",
+    "GitHub API": "gggggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggg",
+    "Git Operations": "gggggggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggg",
+    "Actions": "gggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggg",
+    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggg",
+    "Webhooks": "ggggggggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggg",
+    "Issues": "gggggggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggg",
+    "Pull Requests": "gggggggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggg",
+    "Packages": "ggggggggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggg",
+    "Pages": "gggggggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggoggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ygggggggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyygggggg"
+    "Copilot AI Model Providers": "gggggggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggg"
   },
   "uptime": {
-    "claude.ai": 99.61,
+    "claude.ai": 99.66,
     "platform.claude.com": 99.85,
     "Claude API": 100,
-    "Claude Code": 99.77,
-    "Claude Cowork": 99.82,
+    "Claude Code": 99.82,
+    "Claude Cowork": 99.87,
     "Claude for Government": 100,
     "OpenAI APIs": 99.97,
     "ChatGPT": 99.33,
@@ -170,7 +170,12 @@
     "Copilot AI Model Providers": 99.94
   },
   "oaiIncidents": {
+    "12-02": [
+      "Elevated errors with ChatGPT conversations"
+    ],
     "12-01": [
+      "Degraded performance with Dots and Chat",
+      "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
       "Errors viewing API usage"
     ],
     "11-30": [
@@ -364,10 +369,6 @@
     ],
     "09-04": [
       "Users in APAC region may face increased error in ChatGPT, Work, image generation, file upload, Voice, and Codex Cloud"
-    ],
-    "09-03": [
-      "Elevated errors across ChatGPT and Codex",
-      "ChatGPT Work Mode High Error Rates"
     ]
   },
   "githubIncidents": {
@@ -398,7 +399,6 @@
     ]
   },
   "claudeMinutes": {
-    "09-03": 561,
     "09-11": 27,
     "09-15": 258,
     "09-22": 222,
@@ -418,14 +418,6 @@
   },
   "claudeDetails": {
     "Claude API": {
-      "09-03": {
-        "partialMinutes": 187,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors for Claude Sonnet 5",
-          "Elevated errors for multiple models"
-        ]
-      },
       "09-10": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -572,14 +564,6 @@
       }
     },
     "claude.ai": {
-      "09-03": {
-        "partialMinutes": 187,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors for Claude Sonnet 5",
-          "Elevated errors for multiple models"
-        ]
-      },
       "09-11": {
         "partialMinutes": 9,
         "majorMinutes": 0,
@@ -807,14 +791,6 @@
       }
     },
     "Claude Code": {
-      "09-03": {
-        "partialMinutes": 187,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors for Claude Sonnet 5",
-          "Elevated errors for multiple models"
-        ]
-      },
       "09-11": {
         "partialMinutes": 9,
         "majorMinutes": 0,
@@ -1029,14 +1005,6 @@
       }
     },
     "Claude Cowork": {
-      "09-03": {
-        "partialMinutes": 187,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors for Claude Sonnet 5",
-          "Elevated errors for multiple models"
-        ]
-      },
       "09-10": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -1378,15 +1346,20 @@
         "titles": [
           "Elevated errors for image generation"
         ]
-      },
-      "09-03": {
-        "titles": [
-          "Elevated errors across ChatGPT and Codex",
-          "ChatGPT Work Mode High Error Rates"
-        ]
       }
     },
     "ChatGPT": {
+      "12-02": {
+        "titles": [
+          "Elevated errors with ChatGPT conversations"
+        ]
+      },
+      "12-01": {
+        "titles": [
+          "Degraded performance with Dots and Chat",
+          "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
+        ]
+      },
       "11-30": {
         "titles": [
           "Elevated errors in ChatGPT",
@@ -1622,15 +1595,14 @@
         "titles": [
           "Users in APAC region may face increased error in ChatGPT, Work, image generation, file upload, Voice, and Codex Cloud"
         ]
-      },
-      "09-03": {
-        "titles": [
-          "Elevated errors across ChatGPT and Codex",
-          "ChatGPT Work Mode High Error Rates"
-        ]
       }
     },
     "Codex": {
+      "12-01": {
+        "titles": [
+          "Degraded performance with Dots and Chat"
+        ]
+      },
       "11-30": {
         "titles": [
           "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex"
@@ -1703,12 +1675,6 @@
       "09-04": {
         "titles": [
           "Users in APAC region may face increased error in ChatGPT, Work, image generation, file upload, Voice, and Codex Cloud"
-        ]
-      },
-      "09-03": {
-        "titles": [
-          "Elevated errors across ChatGPT and Codex",
-          "ChatGPT Work Mode High Error Rates"
         ]
       }
     },
@@ -2400,13 +2366,6 @@
     },
     "Codespaces": {},
     "Copilot AI Model Providers": {
-      "09-03": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Incident with Grok Copilot AI Model Provider"
-        ]
-      },
       "09-15": {
         "partialMinutes": 0,
         "majorMinutes": 0,
