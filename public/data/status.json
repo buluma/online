@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-02T02:12:17.668Z",
-  "startDate": "09-04",
+  "updated": "2026-12-03T02:04:56.538Z",
+  "startDate": "09-05",
   "dates": [
-    "09-04",
     "09-05",
     "09-06",
     "09-07",
@@ -91,7 +90,8 @@
     "11-29",
     "11-30",
     "12-01",
-    "12-02"
+    "12-02",
+    "12-03"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "gggggggogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygg",
-    "Claude Code": "gggggggogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggoggggg",
-    "platform.claude.com": "gggggggggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggg",
-    "Claude Cowork": "ggggggyyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggoggggg",
+    "claude.ai": "ggggggogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyg",
+    "Claude Code": "ggggggogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggg",
+    "platform.claude.com": "ggggggggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyg",
+    "Claude Cowork": "gggggyyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ggggggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggg",
-    "ChatGPT": "yyggggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoy",
-    "Codex": "yyggggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyg",
+    "OpenAI APIs": "gggggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggg",
+    "ChatGPT": "yggggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoyg",
+    "Codex": "yggggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "gggggggggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "ggggggggggggggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggg",
-    "Git Operations": "gggggggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggg",
-    "Actions": "gggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggg",
-    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggg",
-    "Webhooks": "ggggggggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggg",
-    "Issues": "gggggggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggg",
-    "Pull Requests": "gggggggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggg",
-    "Packages": "ggggggggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggg",
-    "Pages": "gggggggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggoggggggg",
+    "GitHub API": "ggggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggg",
+    "Git Operations": "ggggggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggg",
+    "Actions": "ggggggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrg",
+    "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrgggggggggggggggggggggg",
+    "Webhooks": "gggggggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyg",
+    "Issues": "ggggggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggyg",
+    "Pull Requests": "ggggggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggyg",
+    "Packages": "gggggggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggg",
+    "Pages": "ggggggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "gggggggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggg"
+    "Copilot AI Model Providers": "ggggggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyg"
   },
   "uptime": {
     "claude.ai": 99.66,
@@ -162,7 +162,7 @@
     "GitHub API": 100,
     "Issues": 99.98,
     "Pull Requests": 99.85,
-    "Actions": 99.81,
+    "Actions": 99.7,
     "Packages": 99.99,
     "Pages": 99.98,
     "Copilot": 99.99,
@@ -366,9 +366,6 @@
     "09-08": [
       "Elevated errors for image generation",
       "File uploads are delayed or failing"
-    ],
-    "09-04": [
-      "Users in APAC region may face increased error in ChatGPT, Work, image generation, file upload, Voice, and Codex Cloud"
     ]
   },
   "githubIncidents": {
@@ -396,6 +393,9 @@
     ],
     "11-11": [
       "Impact across multiple GitHub products including Actions, Pages, and Copilot products."
+    ],
+    "12-02": [
+      "Incident with Webhooks and Actions"
     ]
   },
   "claudeMinutes": {
@@ -788,6 +788,13 @@
         "events": [
           "Claude for Microsoft 365 add-in missing for some users"
         ]
+      },
+      "12-02": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Delays in the arrival of purchased Claude credits"
+        ]
       }
     },
     "Claude Code": {
@@ -1001,6 +1008,13 @@
         "majorMinutes": 0,
         "events": [
           "Elevated errors on claude.ai, Claude Code, and platform.claude.com"
+        ]
+      },
+      "12-02": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Delays in the arrival of purchased Claude credits"
         ]
       }
     },
@@ -1590,11 +1604,6 @@
           "Elevated errors for image generation",
           "File uploads are delayed or failing"
         ]
-      },
-      "09-04": {
-        "titles": [
-          "Users in APAC region may face increased error in ChatGPT, Work, image generation, file upload, Voice, and Codex Cloud"
-        ]
       }
     },
     "Codex": {
@@ -1670,11 +1679,6 @@
       "09-13": {
         "titles": [
           "Codex GitHub Review and Pull Request Failures"
-        ]
-      },
-      "09-04": {
-        "titles": [
-          "Users in APAC region may face increased error in ChatGPT, Work, image generation, file upload, Voice, and Codex Cloud"
         ]
       }
     },
@@ -1967,6 +1971,13 @@
         "events": [
           "Incident with Actions"
         ]
+      },
+      "12-02": {
+        "partialMinutes": 16,
+        "majorMinutes": 142,
+        "events": [
+          "Incident with Webhooks and Actions"
+        ]
       }
     },
     "Copilot": {
@@ -2078,6 +2089,13 @@
         "events": [
           "Investigating degraded experiences across GitHub products"
         ]
+      },
+      "12-02": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Incident with Webhooks and Actions"
+        ]
       }
     },
     "Issues": {
@@ -2164,6 +2182,13 @@
         "majorMinutes": 21,
         "events": [
           "Investigating degraded experiences across GitHub products"
+        ]
+      },
+      "12-02": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Incident with Webhooks and Actions"
         ]
       }
     },
@@ -2265,6 +2290,13 @@
         "majorMinutes": 21,
         "events": [
           "Investigating degraded experiences across GitHub products"
+        ]
+      },
+      "12-02": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Incident with Webhooks and Actions"
         ]
       }
     },
@@ -2455,6 +2487,13 @@
         "majorMinutes": 0,
         "events": [
           "MAI Code 2 Degredation"
+        ]
+      },
+      "12-02": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Disruption with some GitHub services"
         ]
       }
     }
