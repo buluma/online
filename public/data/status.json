@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:44:18.679Z",
+  "updated": "2026-12-04T22:29:23.458Z",
   "startDate": "09-06",
   "dates": [
     "09-06",
@@ -170,6 +170,9 @@
     "Copilot AI Model Providers": 99.93
   },
   "oaiIncidents": {
+    "12-04": [
+      "Intermittent errors starting and resuming Codex Cloud tasks"
+    ],
     "12-02": [
       "Elevated errors with ChatGPT conversations"
     ],
@@ -1607,6 +1610,11 @@
       }
     },
     "Codex": {
+      "12-04": {
+        "titles": [
+          "Intermittent errors starting and resuming Codex Cloud tasks"
+        ]
+      },
       "12-01": {
         "titles": [
           "Degraded performance with Dots and Chat"
