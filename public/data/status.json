@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:17:19.664Z",
+  "updated": "2026-12-04T14:44:18.679Z",
   "startDate": "09-06",
   "dates": [
     "09-06",
@@ -126,11 +126,11 @@
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ggggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggg",
-    "ChatGPT": "ggggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygg",
-    "Codex": "ggggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyggg",
+    "OpenAI APIs": "gggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggg",
+    "ChatGPT": "gggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoyggg",
+    "Codex": "gggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "gggggggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "ggggggggggggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
     "GitHub API": "gggggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggg",
