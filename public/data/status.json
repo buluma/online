@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:38:02.982Z",
+  "updated": "2026-12-05T23:59:31.875Z",
   "startDate": "09-07",
   "dates": [
     "09-07",
@@ -127,7 +127,7 @@
   },
   "openaiDaily": {
     "OpenAI APIs": "ggggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggg",
-    "ChatGPT": "ggyyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggg",
+    "ChatGPT": "ggyyggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggy",
     "Codex": "ggggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "gggggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggg"
@@ -152,7 +152,7 @@
     "Claude Code": 99.82,
     "Claude Cowork": 99.87,
     "Claude for Government": 100,
-    "OpenAI APIs": 99.97,
+    "OpenAI APIs": 99.94,
     "ChatGPT": 99.33,
     "Codex": 99.94,
     "Sora": 100,
@@ -171,6 +171,7 @@
   },
   "oaiIncidents": {
     "12-05": [
+      "Elevated errors in ChatGPT conversations",
       "Elevated error rates in the Agents API"
     ],
     "12-04": [
@@ -1371,6 +1372,7 @@
     "ChatGPT": {
       "12-05": {
         "titles": [
+          "Elevated errors in ChatGPT conversations",
           "Elevated error rates in the Agents API"
         ]
       },
