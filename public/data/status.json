@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:59:06.129Z",
+  "updated": "2026-12-07T22:47:54.943Z",
   "startDate": "09-09",
   "dates": [
     "09-09",
@@ -94,11 +94,11 @@
     "12-07"
   ],
   "currentStatus": {
-    "claude.ai": "r",
+    "claude.ai": "g",
     "Claude API": "g",
     "platform.claude.com": "g",
-    "Claude Code": "r",
-    "Claude Cowork": "r",
+    "Claude Code": "g",
+    "Claude Cowork": "g",
     "Claude for Government": "g",
     "OpenAI APIs": "g",
     "ChatGPT": "g",
@@ -127,7 +127,7 @@
   },
   "openaiDaily": {
     "OpenAI APIs": "ggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggggg",
-    "ChatGPT": "yyggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyg",
+    "ChatGPT": "yyggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyg",
     "Codex": "ggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyggggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "gggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggg"
@@ -135,22 +135,22 @@
   "githubDaily": {
     "GitHub API": "ggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggg",
     "Git Operations": "ggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggg",
-    "Actions": "ggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggg",
+    "Actions": "ggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggr",
     "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrgggggggggggggggggggggggggg",
     "Webhooks": "gggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggg",
     "Issues": "ggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggyggggg",
     "Pull Requests": "ggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggyggggg",
     "Packages": "gggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggg",
-    "Pages": "ggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggg",
+    "Pages": "ggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggy",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "Copilot AI Model Providers": "ggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggg"
   },
   "uptime": {
-    "claude.ai": 99.63,
+    "claude.ai": 99.62,
     "platform.claude.com": 99.85,
     "Claude API": 100,
-    "Claude Code": 99.8,
-    "Claude Cowork": 99.85,
+    "Claude Code": 99.78,
+    "Claude Cowork": 99.83,
     "Claude for Government": 100,
     "OpenAI APIs": 99.94,
     "ChatGPT": 99.33,
@@ -162,7 +162,7 @@
     "GitHub API": 100,
     "Issues": 99.98,
     "Pull Requests": 99.85,
-    "Actions": 99.7,
+    "Actions": 99.67,
     "Packages": 99.99,
     "Pages": 99.98,
     "Copilot": 99.99,
@@ -171,6 +171,7 @@
   },
   "oaiIncidents": {
     "12-07": [
+      "Intermittent errors starting and resuming Codex Cloud tasks",
       "Elevated errors with ChatGPT conversations"
     ],
     "12-06": [
@@ -179,9 +180,6 @@
     ],
     "12-05": [
       "Elevated error rates in the Agents API"
-    ],
-    "12-04": [
-      "Intermittent errors starting and resuming Codex Cloud tasks"
     ],
     "12-02": [
       "Elevated errors with ChatGPT conversations"
@@ -405,6 +403,9 @@
     ],
     "12-02": [
       "Incident with Webhooks and Actions"
+    ],
+    "12-07": [
+      "Disruption with GitHub Actions"
     ]
   },
   "claudeMinutes": {
@@ -423,7 +424,7 @@
     "11-23": 21,
     "11-24": 24,
     "11-27": 15,
-    "12-07": 87,
+    "12-07": 153,
     "11-16": 150
   },
   "claudeDetails": {
@@ -574,7 +575,7 @@
       },
       "12-07": {
         "partialMinutes": 0,
-        "majorMinutes": 29,
+        "majorMinutes": 51,
         "events": [
           "Elevated errors for multiple models"
         ]
@@ -815,7 +816,7 @@
       },
       "12-07": {
         "partialMinutes": 0,
-        "majorMinutes": 29,
+        "majorMinutes": 51,
         "events": [
           "Elevated errors for multiple models"
         ]
@@ -963,7 +964,7 @@
       },
       "12-07": {
         "partialMinutes": 0,
-        "majorMinutes": 29,
+        "majorMinutes": 51,
         "events": [
           "Elevated errors for multiple models"
         ]
@@ -1236,7 +1237,7 @@
       },
       "12-07": {
         "partialMinutes": 0,
-        "majorMinutes": 29,
+        "majorMinutes": 51,
         "events": [
           "Elevated errors for multiple models"
         ]
@@ -1650,7 +1651,7 @@
       }
     },
     "Codex": {
-      "12-04": {
+      "12-07": {
         "titles": [
           "Intermittent errors starting and resuming Codex Cloud tasks"
         ]
@@ -2032,6 +2033,13 @@
         "majorMinutes": 0,
         "events": [
           "Incident with Actions"
+        ]
+      },
+      "12-07": {
+        "partialMinutes": 0,
+        "majorMinutes": 27,
+        "events": [
+          "Disruption with GitHub Actions"
         ]
       }
     },
@@ -2448,6 +2456,13 @@
         "majorMinutes": 0,
         "events": [
           "Investigating degraded experiences across GitHub products"
+        ]
+      },
+      "12-07": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Disruption with GitHub Actions"
         ]
       }
     },
