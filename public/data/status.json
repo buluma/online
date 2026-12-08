@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-07T22:47:54.943Z",
-  "startDate": "09-09",
+  "updated": "2026-12-08T10:52:38.537Z",
+  "startDate": "09-10",
   "dates": [
-    "09-09",
     "09-10",
     "09-11",
     "09-12",
@@ -91,7 +90,8 @@
     "12-04",
     "12-05",
     "12-06",
-    "12-07"
+    "12-07",
+    "12-08"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "ggogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggr",
-    "Claude Code": "ggogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggr",
-    "platform.claude.com": "ggggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggg",
-    "Claude Cowork": "gyyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggr",
+    "claude.ai": "gogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrg",
+    "Claude Code": "gogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrg",
+    "platform.claude.com": "gggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggg",
+    "Claude Cowork": "yyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ggygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggggg",
-    "ChatGPT": "yyggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyg",
-    "Codex": "ggggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyggggggg",
+    "OpenAI APIs": "gygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggg",
+    "ChatGPT": "yggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygy",
+    "Codex": "gggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "gggggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "ggggggggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "ggggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggg",
-    "Git Operations": "ggggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggg",
-    "Actions": "ggggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggr",
-    "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrgggggggggggggggggggggggggg",
-    "Webhooks": "gggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggg",
-    "Issues": "ggggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggyggggg",
-    "Pull Requests": "ggggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggyggggg",
-    "Packages": "gggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggg",
-    "Pages": "ggggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggy",
+    "GitHub API": "gggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggg",
+    "Git Operations": "gggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggg",
+    "Actions": "gggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrg",
+    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggg",
+    "Webhooks": "ggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggygggggg",
+    "Issues": "gggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggg",
+    "Pull Requests": "gggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggg",
+    "Packages": "ggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggg",
+    "Pages": "gggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ggggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggg"
+    "Copilot AI Model Providers": "gggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggg"
   },
   "uptime": {
     "claude.ai": 99.62,
@@ -170,6 +170,9 @@
     "Copilot AI Model Providers": 99.93
   },
   "oaiIncidents": {
+    "12-08": [
+      "Elevated errors with ChatGPT conversations"
+    ],
     "12-07": [
       "Intermittent errors starting and resuming Codex Cloud tasks",
       "Elevated errors with ChatGPT conversations"
@@ -370,9 +373,6 @@
     "09-10": [
       "Elevated errors affecting ChatGPT Work",
       "Unable to open shared ChatGPT Project using direct link"
-    ],
-    "09-09": [
-      "Increased Error Rate For Pro and Plus Plan Conversations"
     ]
   },
   "githubIncidents": {
@@ -1247,6 +1247,11 @@
   },
   "openaiDetails": {
     "OpenAI APIs": {
+      "12-08": {
+        "titles": [
+          "Elevated errors with ChatGPT conversations"
+        ]
+      },
       "12-01": {
         "titles": [
           "Errors viewing API usage"
@@ -1397,6 +1402,11 @@
       }
     },
     "ChatGPT": {
+      "12-08": {
+        "titles": [
+          "Elevated errors with ChatGPT conversations"
+        ]
+      },
       "12-07": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
@@ -1643,14 +1653,14 @@
           "Elevated errors affecting ChatGPT Work",
           "Unable to open shared ChatGPT Project using direct link"
         ]
-      },
-      "09-09": {
-        "titles": [
-          "Increased Error Rate For Pro and Plus Plan Conversations"
-        ]
       }
     },
     "Codex": {
+      "12-08": {
+        "titles": [
+          "Elevated errors with ChatGPT conversations"
+        ]
+      },
       "12-07": {
         "titles": [
           "Intermittent errors starting and resuming Codex Cloud tasks"
