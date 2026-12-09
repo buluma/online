@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-08T23:30:18.931Z",
-  "startDate": "09-10",
+  "updated": "2026-12-09T11:12:21.387Z",
+  "startDate": "09-11",
   "dates": [
-    "09-10",
     "09-11",
     "09-12",
     "09-13",
@@ -91,7 +90,8 @@
     "12-05",
     "12-06",
     "12-07",
-    "12-08"
+    "12-08",
+    "12-09"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "gogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrg",
-    "Claude Code": "gogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrg",
-    "platform.claude.com": "gggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggg",
-    "Claude Cowork": "yyyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrg",
+    "claude.ai": "ogggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgy",
+    "Claude Code": "ogggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgg",
+    "platform.claude.com": "ggggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggg",
+    "Claude Cowork": "yyyyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "gygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggg",
-    "ChatGPT": "yggygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyg",
-    "Codex": "gggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggg",
+    "OpenAI APIs": "ygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggggggg",
+    "ChatGPT": "ggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygyg",
+    "Codex": "ggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyggggggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "ggggggggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "gggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggg",
-    "Git Operations": "gggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggg",
-    "Actions": "gggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrg",
-    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggg",
-    "Webhooks": "ggggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggygggggg",
-    "Issues": "gggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggg",
-    "Pull Requests": "gggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggg",
-    "Packages": "ggggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggg",
-    "Pages": "gggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyg",
+    "GitHub API": "ggygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggg",
+    "Git Operations": "ggggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggg",
+    "Actions": "ggygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrgg",
+    "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrgggggggggggggggggggggggggggg",
+    "Webhooks": "gggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggg",
+    "Issues": "ggygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggyggggggg",
+    "Pull Requests": "ggrggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggyggggggg",
+    "Packages": "gggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggg",
+    "Pages": "ggygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "gggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggg"
+    "Copilot AI Model Providers": "ggggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggg"
   },
   "uptime": {
     "claude.ai": 99.62,
@@ -369,10 +369,6 @@
     "09-11": [
       "Elevated errors for GPT-5.6 Sol on the API",
       "Elevated errors for ChatGPT users in Europe"
-    ],
-    "09-10": [
-      "Elevated errors affecting ChatGPT Work",
-      "Unable to open shared ChatGPT Project using direct link"
     ]
   },
   "githubIncidents": {
@@ -429,13 +425,6 @@
   },
   "claudeDetails": {
     "Claude API": {
-      "09-10": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated latency on the Claude API for some users"
-        ]
-      },
       "09-11": {
         "partialMinutes": 9,
         "majorMinutes": 0,
@@ -820,6 +809,13 @@
         "events": [
           "Elevated errors for multiple models"
         ]
+      },
+      "12-09": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Some users unable to make purchases in the Claude iOS app"
+        ]
       }
     },
     "Claude Code": {
@@ -1051,14 +1047,6 @@
       }
     },
     "Claude Cowork": {
-      "09-10": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Degraded functionality for Claude Cowork on Windows",
-          "Elevated latency on the Claude API for some users"
-        ]
-      },
       "09-11": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -1646,12 +1634,6 @@
       "09-11": {
         "titles": [
           "Elevated errors for ChatGPT users in Europe"
-        ]
-      },
-      "09-10": {
-        "titles": [
-          "Elevated errors affecting ChatGPT Work",
-          "Unable to open shared ChatGPT Project using direct link"
         ]
       }
     },
