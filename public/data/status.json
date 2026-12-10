@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:56:25.953Z",
+  "updated": "2026-12-10T18:01:25.745Z",
   "startDate": "09-12",
   "dates": [
     "09-12",
@@ -126,20 +126,20 @@
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ygggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggggggg",
-    "ChatGPT": "ggygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygyg",
-    "Codex": "ggggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggyggggggggg",
+    "OpenAI APIs": "gggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggg",
+    "ChatGPT": "gygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggy",
+    "Codex": "gggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggy",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "gggggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "ggggggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
     "GitHub API": "gygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggg",
     "Git Operations": "gggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggg",
-    "Actions": "gygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggg",
+    "Actions": "gygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggy",
     "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggg",
     "Webhooks": "ggggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggygggggggg",
-    "Issues": "gygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggg",
-    "Pull Requests": "grggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggg",
+    "Issues": "gygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggr",
+    "Pull Requests": "grggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggr",
     "Packages": "ggggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggg",
     "Pages": "gygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
@@ -160,8 +160,8 @@
     "Git Operations": 99.99,
     "Webhooks": 99.98,
     "GitHub API": 100,
-    "Issues": 99.98,
-    "Pull Requests": 99.85,
+    "Issues": 99.97,
+    "Pull Requests": 99.84,
     "Actions": 99.67,
     "Packages": 99.99,
     "Pages": 99.98,
@@ -170,6 +170,9 @@
     "Copilot AI Model Providers": 99.93
   },
   "oaiIncidents": {
+    "12-10": [
+      "Elevated errors with ChatGPT web and Codex Web"
+    ],
     "12-08": [
       "Elevated errors with ChatGPT conversations"
     ],
@@ -1351,6 +1354,11 @@
       }
     },
     "ChatGPT": {
+      "12-10": {
+        "titles": [
+          "Elevated errors with ChatGPT web and Codex Web"
+        ]
+      },
       "12-08": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
@@ -1387,6 +1395,11 @@
         "titles": [
           "Elevated errors in ChatGPT",
           "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex"
+        ]
+      },
+      "11-26": {
+        "titles": [
+          "Elevated errors with Codex GitHub reviews and pull request merges"
         ]
       },
       "11-25": {
@@ -1609,24 +1622,9 @@
           "Degraded performance with Dots and Chat"
         ]
       },
-      "11-30": {
-        "titles": [
-          "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex"
-        ]
-      },
       "11-26": {
         "titles": [
           "Elevated errors with Codex GitHub reviews and pull request merges"
-        ]
-      },
-      "11-25": {
-        "titles": [
-          "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors"
-        ]
-      },
-      "11-06": {
-        "titles": [
-          "ChatGPT Work and Dots Errors"
         ]
       },
       "10-21": {
@@ -1989,6 +1987,13 @@
         "events": [
           "Disruption with GitHub Actions"
         ]
+      },
+      "12-10": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Disruption with some GitHub services"
+        ]
       }
     },
     "Copilot": {
@@ -2201,6 +2206,13 @@
         "events": [
           "Incident with Webhooks and Actions"
         ]
+      },
+      "12-10": {
+        "partialMinutes": 0,
+        "majorMinutes": 6,
+        "events": [
+          "Disruption with some GitHub services"
+        ]
       }
     },
     "Pull Requests": {
@@ -2308,6 +2320,13 @@
         "majorMinutes": 0,
         "events": [
           "Incident with Webhooks and Actions"
+        ]
+      },
+      "12-10": {
+        "partialMinutes": 0,
+        "majorMinutes": 9,
+        "events": [
+          "Disruption with some GitHub services"
         ]
       }
     },
