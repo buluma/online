@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-11T09:10:57.096Z",
-  "startDate": "09-13",
+  "updated": "2026-12-12T02:24:53.791Z",
+  "startDate": "09-14",
   "dates": [
-    "09-13",
     "09-14",
     "09-15",
     "09-16",
@@ -91,7 +90,8 @@
     "12-08",
     "12-09",
     "12-10",
-    "12-11"
+    "12-11",
+    "12-12"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "ggoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygo",
-    "Claude Code": "ggoggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggo",
-    "platform.claude.com": "ggggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggg",
-    "Claude Cowork": "yyoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggo",
+    "claude.ai": "goggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygog",
+    "Claude Code": "goggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggog",
+    "platform.claude.com": "gggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggg",
+    "Claude Cowork": "yoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggog",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
     "OpenAI APIs": "ggggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggggggggg",
-    "ChatGPT": "ygyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyg",
+    "ChatGPT": "ygyggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyy",
     "Codex": "ggggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "gggggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "ygggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggg",
-    "Git Operations": "ggggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggg",
-    "Actions": "ygggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyg",
-    "Copilot": "gggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyg",
-    "Webhooks": "gggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggg",
-    "Issues": "ygggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrg",
-    "Pull Requests": "rggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrg",
-    "Packages": "gggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggg",
-    "Pages": "ygggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggg",
+    "GitHub API": "gggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggg",
+    "Git Operations": "gggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggg",
+    "Actions": "gggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygg",
+    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygg",
+    "Webhooks": "ggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggygggggggggg",
+    "Issues": "gggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgg",
+    "Pull Requests": "ggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgg",
+    "Packages": "ggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggg",
+    "Pages": "gggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ggyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggg"
+    "Copilot AI Model Providers": "gyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggg"
   },
   "uptime": {
     "claude.ai": 99.61,
@@ -161,7 +161,7 @@
     "Webhooks": 99.98,
     "GitHub API": 100,
     "Issues": 99.97,
-    "Pull Requests": 99.84,
+    "Pull Requests": 99.9,
     "Actions": 99.67,
     "Packages": 99.99,
     "Pages": 99.98,
@@ -171,6 +171,7 @@
   },
   "oaiIncidents": {
     "12-11": [
+      "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
       "Elevated errors with Codex and ChatGPT conversations"
     ],
     "12-10": [
@@ -364,10 +365,6 @@
     "09-14": [
       "Degraded Performance affecting Agents API",
       "Elevated error rates for Codex and ChatGPT Work"
-    ],
-    "09-13": [
-      "Elevated errors for ChatGPT users in Europe",
-      "Codex GitHub Review and Pull Request Failures"
     ]
   },
   "githubIncidents": {
@@ -1046,13 +1043,6 @@
       }
     },
     "Claude Cowork": {
-      "09-13": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Degraded functionality for Claude Cowork on Windows"
-        ]
-      },
       "09-14": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -1378,6 +1368,7 @@
     "ChatGPT": {
       "12-11": {
         "titles": [
+          "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
           "Elevated errors with Codex and ChatGPT conversations"
         ]
       },
@@ -1621,11 +1612,6 @@
         "titles": [
           "Elevated error rates for Codex and ChatGPT Work"
         ]
-      },
-      "09-13": {
-        "titles": [
-          "Elevated errors for ChatGPT users in Europe"
-        ]
       }
     },
     "Codex": {
@@ -1697,11 +1683,6 @@
         "titles": [
           "Elevated error rates for Codex and ChatGPT Work"
         ]
-      },
-      "09-13": {
-        "titles": [
-          "Codex GitHub Review and Pull Request Failures"
-        ]
       }
     },
     "Sora": {},
@@ -1730,13 +1711,6 @@
   },
   "githubDetails": {
     "GitHub API": {
-      "09-13": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Incident with several GitHub Services"
-        ]
-      },
       "09-23": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -1847,13 +1821,6 @@
       }
     },
     "Actions": {
-      "09-13": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Incident with several GitHub Services"
-        ]
-      },
       "10-01": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -2149,13 +2116,6 @@
       }
     },
     "Issues": {
-      "09-13": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Incident with several GitHub Services"
-        ]
-      },
       "10-07": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -2250,13 +2210,6 @@
       }
     },
     "Pull Requests": {
-      "09-13": {
-        "partialMinutes": 0,
-        "majorMinutes": 73,
-        "events": [
-          "Incident with several GitHub Services"
-        ]
-      },
       "09-20": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -2388,13 +2341,6 @@
       }
     },
     "Pages": {
-      "09-13": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Incident with several GitHub Services"
-        ]
-      },
       "10-05": {
         "partialMinutes": 0,
         "majorMinutes": 0,
