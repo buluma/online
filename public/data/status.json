@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-12T18:01:44.880Z",
-  "startDate": "09-14",
+  "updated": "2026-12-13T07:30:51.903Z",
+  "startDate": "09-15",
   "dates": [
-    "09-14",
     "09-15",
     "09-16",
     "09-17",
@@ -91,7 +90,8 @@
     "12-09",
     "12-10",
     "12-11",
-    "12-12"
+    "12-12",
+    "12-13"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "goggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygog",
-    "Claude Code": "goggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggog",
-    "platform.claude.com": "gggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggg",
-    "Claude Cowork": "yoggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggog",
+    "claude.ai": "oggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygogg",
+    "Claude Code": "oggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggogg",
+    "platform.claude.com": "ggggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggg",
+    "Claude Cowork": "oggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggogg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "gggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggg",
-    "ChatGPT": "gyggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyg",
-    "Codex": "gggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggygg",
+    "OpenAI APIs": "ggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggggggggggg",
+    "ChatGPT": "yggggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyygg",
+    "Codex": "ggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "ggggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "gggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggg",
-    "Git Operations": "gggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggg",
-    "Actions": "gggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygg",
-    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygg",
-    "Webhooks": "ggggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggygggggggggg",
-    "Issues": "gggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgg",
-    "Pull Requests": "ggggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgg",
-    "Packages": "ggggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggg",
-    "Pages": "gggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggg",
+    "GitHub API": "ggggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggg",
+    "Git Operations": "ggggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggg",
+    "Actions": "ggggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggg",
+    "Copilot": "gggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggg",
+    "Webhooks": "gggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggg",
+    "Issues": "ggggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggg",
+    "Pull Requests": "gggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggg",
+    "Packages": "gggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggg",
+    "Pages": "ggggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "gyoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggg"
+    "Copilot AI Model Providers": "yoygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggg"
   },
   "uptime": {
     "claude.ai": 99.61,
@@ -361,10 +361,6 @@
       "Ads Manager login issues",
       "Elevated errors from GPT-5.6 and GPT-5.6 Instant on paid plans",
       "Elevated errors affecting Work Mode in ChatGPT"
-    ],
-    "09-14": [
-      "Degraded Performance affecting Agents API",
-      "Elevated error rates for Codex and ChatGPT Work"
     ]
   },
   "githubIncidents": {
@@ -1043,13 +1039,6 @@
       }
     },
     "Claude Cowork": {
-      "09-14": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Degraded functionality for Claude Cowork on Windows"
-        ]
-      },
       "09-15": {
         "partialMinutes": 86,
         "majorMinutes": 0,
@@ -1358,11 +1347,6 @@
         "titles": [
           "Ads Manager login issues"
         ]
-      },
-      "09-14": {
-        "titles": [
-          "Degraded Performance affecting Agents API"
-        ]
       }
     },
     "ChatGPT": {
@@ -1607,11 +1591,6 @@
           "Elevated errors from GPT-5.6 and GPT-5.6 Instant on paid plans",
           "Elevated errors affecting Work Mode in ChatGPT"
         ]
-      },
-      "09-14": {
-        "titles": [
-          "Elevated error rates for Codex and ChatGPT Work"
-        ]
       }
     },
     "Codex": {
@@ -1677,11 +1656,6 @@
       "09-23": {
         "titles": [
           "Mobile users unable to see Work Mode and the Model Picker"
-        ]
-      },
-      "09-14": {
-        "titles": [
-          "Elevated error rates for Codex and ChatGPT Work"
         ]
       }
     },
