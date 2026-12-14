@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:49:36.142Z",
+  "updated": "2026-12-14T19:01:20.454Z",
   "startDate": "09-16",
   "dates": [
     "09-16",
@@ -101,7 +101,7 @@
     "Claude Cowork": "g",
     "Claude for Government": "g",
     "OpenAI APIs": "g",
-    "ChatGPT": "y",
+    "ChatGPT": "g",
     "Codex": "g",
     "Sora": "g",
     "FedRAMP": "g",
@@ -126,11 +126,11 @@
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ggygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggogggggggggggggggggggggggg",
-    "ChatGPT": "yggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyygg",
-    "Codex": "ggggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggy",
+    "OpenAI APIs": "gygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggy",
+    "ChatGPT": "ggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyggg",
+    "Codex": "gggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyy",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "gggggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "ggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
     "GitHub API": "gggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggg",
@@ -170,7 +170,7 @@
     "Copilot AI Model Providers": 99.93
   },
   "oaiIncidents": {
-    "12-13": [
+    "12-14": [
       "Elevated error rates in ChatGPT, Codex"
     ],
     "12-11": [
@@ -1174,7 +1174,7 @@
   },
   "openaiDetails": {
     "OpenAI APIs": {
-      "12-13": {
+      "12-14": {
         "titles": [
           "Elevated error rates in ChatGPT, Codex"
         ]
@@ -1319,7 +1319,7 @@
       }
     },
     "ChatGPT": {
-      "12-13": {
+      "12-14": {
         "titles": [
           "Elevated error rates in ChatGPT, Codex"
         ]
@@ -1562,7 +1562,7 @@
       }
     },
     "Codex": {
-      "12-13": {
+      "12-14": {
         "titles": [
           "Elevated error rates in ChatGPT, Codex"
         ]
