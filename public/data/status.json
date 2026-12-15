@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-14T19:01:20.454Z",
-  "startDate": "09-16",
+  "updated": "2026-12-15T15:23:07.324Z",
+  "startDate": "09-17",
   "dates": [
-    "09-16",
     "09-17",
     "09-18",
     "09-19",
@@ -91,7 +90,8 @@
     "12-11",
     "12-12",
     "12-13",
-    "12-14"
+    "12-14",
+    "12-15"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -101,7 +101,7 @@
     "Claude Cowork": "g",
     "Claude for Government": "g",
     "OpenAI APIs": "g",
-    "ChatGPT": "g",
+    "ChatGPT": "y",
     "Codex": "g",
     "Sora": "g",
     "FedRAMP": "g",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "ggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggg",
-    "Claude Code": "ggggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggg",
-    "platform.claude.com": "gggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggg",
-    "Claude Cowork": "ggggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggg",
+    "claude.ai": "gggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygogggg",
+    "Claude Code": "gggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggogggg",
+    "platform.claude.com": "ggggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggg",
+    "Claude Cowork": "gggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggogggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "gygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggy",
-    "ChatGPT": "ggggggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyggg",
-    "Codex": "gggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyy",
+    "OpenAI APIs": "ygggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyg",
+    "ChatGPT": "gggggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyy",
+    "Codex": "ggggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyyg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "ggggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "gggggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggg",
-    "Git Operations": "gggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggg",
-    "Actions": "gggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggg",
-    "Copilot": "ggggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggg",
-    "Webhooks": "ggggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyg",
-    "Issues": "gggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggg",
-    "Pull Requests": "ggggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggg",
-    "Packages": "ggggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggg",
-    "Pages": "gggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggg",
+    "GitHub API": "ggggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggg",
+    "Git Operations": "ggggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggg",
+    "Actions": "ggggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggggg",
+    "Copilot": "gggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggg",
+    "Webhooks": "gggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygg",
+    "Issues": "ggggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggg",
+    "Pull Requests": "gggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggg",
+    "Packages": "gggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggg",
+    "Pages": "ggggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "oygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggg"
+    "Copilot AI Model Providers": "ygggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggg"
   },
   "uptime": {
     "claude.ai": 99.63,
@@ -152,7 +152,7 @@
     "Claude Code": 99.79,
     "Claude Cowork": 99.84,
     "Claude for Government": 100,
-    "OpenAI APIs": 99.94,
+    "OpenAI APIs": 99.95,
     "ChatGPT": 99.33,
     "Codex": 99.94,
     "Sora": 100,
@@ -167,10 +167,16 @@
     "Pages": 99.98,
     "Copilot": 99.99,
     "Codespaces": 100,
-    "Copilot AI Model Providers": 99.93
+    "Copilot AI Model Providers": 99.98
   },
   "oaiIncidents": {
+    "12-15": [
+      "Elevated errors with Responses API background mode",
+      "Elevated error rates across ChatGPT, Codex",
+      "Delays opening and sharing files in ChatGPT"
+    ],
     "12-14": [
+      "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
       "Elevated error rates in ChatGPT, Codex"
     ],
     "12-11": [
@@ -355,10 +361,6 @@
     "09-17": [
       "We are seeing elevated error rates across API models",
       "Elevated errors affecting ChatGPT Work mode"
-    ],
-    "09-16": [
-      "Elevated errors in ChatGPT Work",
-      "Elevated errors with gpt-image-2.5-flare"
     ]
   },
   "githubIncidents": {
@@ -1174,8 +1176,15 @@
   },
   "openaiDetails": {
     "OpenAI APIs": {
+      "12-15": {
+        "titles": [
+          "Elevated errors with Responses API background mode",
+          "Elevated error rates across ChatGPT, Codex"
+        ]
+      },
       "12-14": {
         "titles": [
+          "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
           "Elevated error rates in ChatGPT, Codex"
         ]
       },
@@ -1311,16 +1320,18 @@
         "titles": [
           "We are seeing elevated error rates across API models"
         ]
-      },
-      "09-16": {
-        "titles": [
-          "Elevated errors with gpt-image-2.5-flare"
-        ]
       }
     },
     "ChatGPT": {
+      "12-15": {
+        "titles": [
+          "Elevated error rates across ChatGPT, Codex",
+          "Delays opening and sharing files in ChatGPT"
+        ]
+      },
       "12-14": {
         "titles": [
+          "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
           "Elevated error rates in ChatGPT, Codex"
         ]
       },
@@ -1554,14 +1565,14 @@
           "We are seeing elevated error rates across API models",
           "Elevated errors affecting ChatGPT Work mode"
         ]
-      },
-      "09-16": {
-        "titles": [
-          "Elevated errors in ChatGPT Work"
-        ]
       }
     },
     "Codex": {
+      "12-15": {
+        "titles": [
+          "Elevated error rates across ChatGPT, Codex"
+        ]
+      },
       "12-14": {
         "titles": [
           "Elevated error rates in ChatGPT, Codex"
@@ -2369,13 +2380,6 @@
     },
     "Codespaces": {},
     "Copilot AI Model Providers": {
-      "09-16": {
-        "partialMinutes": 218,
-        "majorMinutes": 0,
-        "events": [
-          "Degradation with Gemini 3.8 Flash"
-        ]
-      },
       "09-17": {
         "partialMinutes": 0,
         "majorMinutes": 0,
