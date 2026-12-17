@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:42:07.442Z",
+  "updated": "2026-12-17T17:54:01.004Z",
   "startDate": "09-19",
   "dates": [
     "09-19",
@@ -101,7 +101,7 @@
     "Claude Cowork": "g",
     "Claude for Government": "g",
     "OpenAI APIs": "g",
-    "ChatGPT": "g",
+    "ChatGPT": "y",
     "Codex": "g",
     "Sora": "g",
     "FedRAMP": "g",
@@ -127,7 +127,7 @@
   },
   "openaiDaily": {
     "OpenAI APIs": "ggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggg",
-    "ChatGPT": "gggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyygg",
+    "ChatGPT": "gggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyy",
     "Codex": "ggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyyggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "gggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
@@ -170,6 +170,9 @@
     "Copilot AI Model Providers": 99.98
   },
   "oaiIncidents": {
+    "12-17": [
+      "Elevated errors with ChatGPT conversations"
+    ],
     "12-16": [
       "Some private plugin skills may not load in ChatGPT",
       "Delays opening and sharing files in ChatGPT"
@@ -1314,6 +1317,11 @@
       }
     },
     "ChatGPT": {
+      "12-17": {
+        "titles": [
+          "Elevated errors with ChatGPT conversations"
+        ]
+      },
       "12-16": {
         "titles": [
           "Some private plugin skills may not load in ChatGPT",
