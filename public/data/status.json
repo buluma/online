@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-16T08:29:21.424Z",
-  "startDate": "09-18",
+  "updated": "2026-12-17T01:45:59.383Z",
+  "startDate": "09-19",
   "dates": [
-    "09-18",
     "09-19",
     "09-20",
     "09-21",
@@ -91,7 +90,8 @@
     "12-13",
     "12-14",
     "12-15",
-    "12-16"
+    "12-16",
+    "12-17"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,10 +119,10 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "ggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggg",
-    "Claude Code": "ggggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggg",
-    "platform.claude.com": "gggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggg",
-    "Claude Cowork": "ggggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggg",
+    "claude.ai": "gggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygogggggg",
+    "Claude Code": "gggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggogggggg",
+    "platform.claude.com": "ggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggg",
+    "Claude Cowork": "gggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggogggggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
@@ -133,17 +133,17 @@
     "FedRAMP": "ggggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggg",
-    "Git Operations": "gggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggg",
-    "Actions": "gggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggg",
-    "Copilot": "ggggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggg",
-    "Webhooks": "ggggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggg",
-    "Issues": "gggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggg",
-    "Pull Requests": "ggygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggggg",
-    "Packages": "ggggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggggg",
-    "Pages": "gggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggggg",
+    "GitHub API": "ggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggg",
+    "Git Operations": "ggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggggg",
+    "Actions": "ggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggggggg",
+    "Copilot": "gggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggggg",
+    "Webhooks": "gggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygggg",
+    "Issues": "ggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggggg",
+    "Pull Requests": "gygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggggg",
+    "Packages": "gggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggggg",
+    "Pages": "ggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "gggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggggg"
+    "Copilot AI Model Providers": "ggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggggg"
   },
   "uptime": {
     "claude.ai": 99.63,
@@ -357,9 +357,6 @@
     ],
     "09-19": [
       "Overbilling for OpenAI-hosted containers in the Agent API"
-    ],
-    "09-18": [
-      "SSO sign-in and SCIM provisioning issues"
     ]
   },
   "githubIncidents": {
@@ -1552,11 +1549,6 @@
       "09-19": {
         "titles": [
           "Overbilling for OpenAI-hosted containers in the Agent API"
-        ]
-      },
-      "09-18": {
-        "titles": [
-          "SSO sign-in and SCIM provisioning issues"
         ]
       }
     },
