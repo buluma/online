@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:54:01.004Z",
+  "updated": "2026-12-17T21:59:37.346Z",
   "startDate": "09-19",
   "dates": [
     "09-19",
@@ -101,7 +101,7 @@
     "Claude Cowork": "g",
     "Claude for Government": "g",
     "OpenAI APIs": "g",
-    "ChatGPT": "y",
+    "ChatGPT": "g",
     "Codex": "g",
     "Sora": "g",
     "FedRAMP": "g",
