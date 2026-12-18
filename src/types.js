@@ -7,8 +7,9 @@
  */
 
 /**
- * Per-day incident titles for an OpenAI service, keyed by "MM-DD".
- * @typedef {Record<string, { titles: string[] }>} TitleDetail
+ * Per-day incident titles and outage minutes for an OpenAI service, keyed by "MM-DD".
+ * Minutes are absent in data fetched before they were stored.
+ * @typedef {Record<string, { titles: string[], partialMinutes?: number, majorMinutes?: number }>} TitleDetail
  */
 
 /**

@@ -24,3 +24,26 @@ test('returns 100 for a missing history instead of NaN', () => {
   assert.equal(rangeUptime('', 7, UPTIME_SCORE), 100);
   assert.equal(rangeUptime(undefined, 7, UPTIME_SCORE), 100);
 });
+
+import { minuteUptime, hasMinuteData } from '../src/uptime.js';
+
+const DATES = ['12-15', '12-16', '12-17', '12-18'];
+
+test('minuteUptime counts major minutes fully and partial minutes at 30%', () => {
+  const details = { '12-17': { partialMinutes: 100, majorMinutes: 14 }, '12-15': { partialMinutes: 0, majorMinutes: 1440 } };
+  // Last 2 days: (14 + 0.3 * 100) minutes down out of 2 * 1440.
+  assert.equal(minuteUptime(details, DATES, 2), 100 * (1 - 44 / 2880));
+  // All 4 days include the full-day outage on 12-15.
+  assert.equal(minuteUptime(details, DATES, 4), 100 * (1 - (1440 + 44) / 5760));
+});
+
+test('minuteUptime ignores days outside the range and title-only entries', () => {
+  assert.equal(minuteUptime({ '12-01': { partialMinutes: 0, majorMinutes: 600 }, '12-18': { titles: ['x'] } }, DATES, 4), 100);
+});
+
+test('hasMinuteData needs details for the service with minutes on every entry', () => {
+  assert.equal(hasMinuteData(undefined), false);
+  assert.equal(hasMinuteData({}), true);
+  assert.equal(hasMinuteData({ '12-18': { partialMinutes: 0, majorMinutes: 5, titles: [] } }), true);
+  assert.equal(hasMinuteData({ '12-18': { titles: ['older data without minutes'] } }), false);
+});

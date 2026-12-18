@@ -13,6 +13,7 @@ import {
   openAIComponentGroups,
 } from './openai-groups.js';
 import { CLAUDE_COMPONENT_MAP, findSharedServices } from '../src/components.js';
+import { hasMinuteData, minuteUptime } from '../src/uptime.js';
 import {
   extractClaudeHistory,
   extractUptimeComponentCodes,
@@ -140,6 +141,28 @@ async function main() {
   for (const [date, titles] of Object.entries(data.oaiIncidents)) {
     const aggregate = uniqueSorted(TRACKED_OPENAI_SERVICES.flatMap(serviceName => data.openaiDetails?.[serviceName]?.[date]?.titles || []));
     assert(JSON.stringify(uniqueSorted(titles)) === JSON.stringify(aggregate), `oaiIncidents["${date}"] matches tracked OpenAI row details`);
+  }
+
+  // The page computes range uptime from stored outage minutes. Over the full
+  // window that must reproduce each provider's published uptime; a mismatch
+  // means the minute data (or the provider's format) has drifted.
+  console.log('\n── Uptime From Outage Minutes ──');
+  /** @type {[string, string[]][]} */
+  const minuteSources = [
+    ['claudeDetails', [...TRACKED_CLAUDE_SERVICES, 'Claude for Government']],
+    ['openaiDetails', OPENAI_SERVICES],
+  ];
+  for (const [group, services] of minuteSources) {
+    for (const serviceName of services) {
+      const details = data[group]?.[serviceName];
+      if (!hasMinuteData(details)) {
+        console.log(`  SKIP: ${group}.${serviceName} has no outage minutes (data fetched before they were stored)`);
+        continue;
+      }
+      const computed = minuteUptime(details, data.dates, data.dates.length);
+      assert(Math.abs(computed - data.uptime[serviceName]) <= 0.02,
+        `${serviceName} outage minutes reproduce published uptime (${computed.toFixed(3)} vs ${data.uptime[serviceName]})`);
+    }
   }
 
   if (OFFLINE) {
