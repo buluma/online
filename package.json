@@ -8,6 +8,7 @@
     "preview": "vite preview",
     "fetch": "node scripts/fetch-status.js",
     "seed": "node scripts/refresh-seed.js",
+    "data:pull": "git fetch origin data && mkdir -p public/data && git show FETCH_HEAD:status.json > public/data/status.json",
     "test": "node --test scripts/*.test.js && node scripts/smoke-test.js --offline",
     "test:live": "node --test scripts/*.test.js && node scripts/smoke-test.js",
     "typecheck": "tsc -p ."

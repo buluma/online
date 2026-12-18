@@ -42,7 +42,7 @@ src/
   styles.css            layout, theme, responsive styles
   data.js               offline fallback data (generated, see below)
 public/
-  data/status.json      live status (committed by CI)
+  data/status.json      live status (not in master; pulled from the data branch)
   og.png, favicon.svg   static assets
 scripts/
   fetch-status.js       fetches APIs, normalizes, writes status.json
@@ -59,9 +59,9 @@ scripts/
 
 ## Data Pipeline
 
-1. `fetch-status.yml` runs every 3 hours (or manually) and writes `public/data/status.json`.
+1. `fetch-status.yml` runs every 3 hours (or manually), starts from the previous `status.json` on the `data` branch, and writes `public/data/status.json`.
 2. The full smoke test compares that file against the live provider pages. If it fails, nothing is committed.
-3. On success the file is committed to `master` and a Pages deploy is triggered.
+3. On success the file is committed to the `data` branch and a Pages deploy is triggered. It lives there, not on `master`, so the bot can push without passing the checks `master` requires.
 4. If a run fails, the workflow opens a `fetch-failure` issue and closes it when a later run succeeds. The site also shows a banner when the data is more than 24 hours old. `status.json` is only rewritten when the content changes, so a shorter threshold would false-alarm during quiet stretches.
 
 `src/data.js` is the fallback shown when `status.json` and the browser cache are both unavailable. It is a snapshot and does not update itself. Refresh it occasionally with `npm run fetch && npm run seed`, then commit.
@@ -78,6 +78,8 @@ npm run dev     # start Vite dev server
 
 The site is served under `/online/`, so open http://localhost:3000/online/ (override the port with `VITE_DEV_PORT`). `npm run build` writes to `dist/`, and `npm run preview` serves it on port 4173 (`VITE_PREVIEW_PORT`). CI runs on Node 22, 24, and 26.
 
+`npm run data:pull` copies the latest committed `status.json` from the `data` branch into `public/data/` without calling the providers. CI and the Pages deploy use it too.
+
 ## Testing
 
 ```bash
@@ -85,7 +87,7 @@ npm test            # unit tests + offline smoke test (no network)
 npm run test:live   # also compares status.json to the live provider pages
 ```
 
-`npm test` validates structure and internal consistency, so it does not depend on live provider state. `npm run test:live` additionally checks history alignment and real-time status against the providers, and is only meaningful right after `npm run fetch`.
+Both need `public/data/status.json`, so run `npm run data:pull` or `npm run fetch` first. `npm test` validates structure and internal consistency, so it does not depend on live provider state. `npm run test:live` additionally checks history alignment and real-time status against the providers, and is only meaningful right after `npm run fetch`.
 
 ## Limitations
 
