@@ -151,6 +151,7 @@ async function main() {
   const minuteSources = [
     ['claudeDetails', [...TRACKED_CLAUDE_SERVICES, 'Claude for Government']],
     ['openaiDetails', OPENAI_SERVICES],
+    ['githubDetails', Object.keys(data.githubDetails || {})],
   ];
   for (const [group, services] of minuteSources) {
     for (const serviceName of services) {

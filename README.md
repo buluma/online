@@ -69,7 +69,7 @@ scripts/
 
 `src/data.js` is the fallback shown when `status.json` and the browser cache are both unavailable. It is a snapshot and does not update itself. Refresh it occasionally with `npm run fetch && npm run seed`, then commit.
 
-Uptime on the scoreboard and cards is computed for the selected range from daily outage minutes with the providers' own formula (major minutes + 30% of partial minutes; degraded does not count). Claude and GitHub minutes come from their uptime calendars; OpenAI's come from the outage windows embedded in its status page (`extractOpenAIImpactMinutes`). The smoke test checks that the 90-day result reproduces each provider's published uptime, so a format change fails the fetch instead of publishing wrong numbers.
+Uptime on the scoreboard, cards and GitHub section is computed for the selected range from daily outage minutes with the providers' own formula (major minutes + 30% of partial minutes; degraded does not count). Claude and GitHub minutes come from their uptime calendars; OpenAI's come from the outage windows embedded in its status page (`extractOpenAIImpactMinutes`). The smoke test checks that the 90-day result reproduces each provider's published uptime, so a format change fails the fetch instead of publishing wrong numbers.
 
 The banner under the header lists active incidents for all three providers and maintenance that is in progress or starts within 7 days (Claude and GitHub; OpenAI publishes none). The page reads these live from the providers' public APIs every 60 seconds, so they are not part of `status.json`.
 
