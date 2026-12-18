@@ -1,5 +1,11 @@
 import { SEED_DATA } from "./data.js";
 import { escAttr, escHtml } from "./escape.js";
+import {
+  CLAUDE_COMPONENT_MAP,
+  GITHUB_COMPONENT_MAP,
+  OPENAI_COMPONENT_GROUPS,
+  liveOpenAIGroupStatus,
+} from "./components.js";
 /** @typedef {import("./types.js").StatusData} StatusData */
 import {
   TOTAL_DAYS,
@@ -111,65 +117,6 @@ const MONTHS = [
   "Dec",
 ];
 const DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-const CLAUDE_LIVE_COMPONENT_MAP = {
-  "claude.ai": "claude.ai",
-  "platform.claude.com (formerly console.anthropic.com)": "platform.claude.com",
-  "Claude API (api.anthropic.com)": "Claude API",
-  "Claude Code": "Claude Code",
-  "Claude Cowork": "Claude Cowork",
-  "Claude for Government": "Claude for Government",
-};
-const OPENAI_LIVE_COMPONENT_GROUPS = {
-  "OpenAI APIs": [
-    "Fine-tuning",
-    "Embeddings",
-    "Images",
-    "Batch",
-    "Audio",
-    "Moderations",
-    "Compliance API",
-    "Codex API",
-    "Responses",
-    "Chat Completions",
-    "Realtime",
-    "Audit Logs",
-    "Ads API",
-  ],
-  ChatGPT: [
-    "Login",
-    "Conversations",
-    "Voice mode",
-    "GPTs",
-    "Image Generation",
-    "Deep Research",
-    "Agent",
-    "Connectors/Apps",
-    "App",
-    "Apps",
-    "ChatGPT Atlas",
-    "Search",
-    "File uploads",
-    "Files",
-    "Shopping Research",
-    "Feed",
-  ],
-  Codex: ["Codex Web", "CLI", "VS Code extension"],
-  Sora: ["Sora", "Video viewing", "Video generation"],
-  FedRAMP: [],
-};
-const GITHUB_LIVE_COMPONENT_MAP = {
-  "API Requests": "GitHub API",
-  "Git Operations": "Git Operations",
-  Actions: "Actions",
-  Copilot: "Copilot",
-  Webhooks: "Webhooks",
-  Issues: "Issues",
-  "Pull Requests": "Pull Requests",
-  Packages: "Packages",
-  Pages: "Pages",
-  Codespaces: "Codespaces",
-  "Copilot AI Model Providers": "Copilot AI Model Providers",
-};
 function buildDates() {
   const now = new Date();
   const today = new Date(
@@ -233,26 +180,6 @@ function fmtShortDate(dateString) {
   const monthIndex = parseInt(parts[0], 10) - 1;
   const day = parseInt(parts[1], 10);
   return MONTHS[monthIndex] + " " + day + ", " + new Date().getFullYear();
-}
-
-function liveOpenAIGroupStatus(components, groupName) {
-  const relevant =
-    groupName === "FedRAMP"
-      ? (components || []).filter(function (component) {
-          return /fedramp/i.test(component.name || "");
-        })
-      : (components || []).filter(function (component) {
-          return (OPENAI_LIVE_COMPONENT_GROUPS[groupName] || []).includes(
-            component.name,
-          );
-        });
-  let worst = "g";
-  relevant.forEach(function (component) {
-    const code = API_STATUS_MAP[component.status] || "g";
-    if ((STATUS_PRIORITY[code] || 0) > (STATUS_PRIORITY[worst] || 0))
-      worst = code;
-  });
-  return worst;
 }
 
 function getDisplayDaily(serviceName, daily) {
@@ -1569,18 +1496,20 @@ async function refreshCurrentStatus(shouldRender) {
     ]);
     const nextStatus = { ...CURRENT_STATUS };
     (claudeSummary.components || []).forEach(function (component) {
-      const serviceName = CLAUDE_LIVE_COMPONENT_MAP[component.name];
+      const serviceName = CLAUDE_COMPONENT_MAP[component.name];
       if (serviceName)
         nextStatus[serviceName] = API_STATUS_MAP[component.status] || "g";
     });
-    Object.keys(OPENAI_LIVE_COMPONENT_GROUPS).forEach(function (groupName) {
+    Object.keys(OPENAI_COMPONENT_GROUPS).forEach(function (groupName) {
       nextStatus[groupName] = liveOpenAIGroupStatus(
         openaiSummary.components || [],
         groupName,
+        API_STATUS_MAP,
+        STATUS_PRIORITY,
       );
     });
     (githubSummary.components || []).forEach(function (component) {
-      const serviceName = GITHUB_LIVE_COMPONENT_MAP[component.name];
+      const serviceName = GITHUB_COMPONENT_MAP[component.name];
       if (serviceName)
         nextStatus[serviceName] = API_STATUS_MAP[component.status] || "g";
     });
