@@ -43,6 +43,7 @@ src/
   data.js               offline fallback data (generated, see below)
   components.js         provider component → service maps (shared by scripts and the page)
   escape.js             HTML escaping for data inserted into the page
+  incidents.js          active incidents and maintenance for the banner
 public/
   data/status.json      live status (not in master; pulled from the data branch)
   og.png, favicon.svg   static assets
@@ -67,6 +68,8 @@ scripts/
 4. If a run fails, the workflow opens a `fetch-failure` issue and closes it when a later run succeeds. The site also shows a banner when the data is more than 24 hours old. `status.json` is only rewritten when the content changes, so a shorter threshold would false-alarm during quiet stretches.
 
 `src/data.js` is the fallback shown when `status.json` and the browser cache are both unavailable. It is a snapshot and does not update itself. Refresh it occasionally with `npm run fetch && npm run seed`, then commit.
+
+The banner under the header lists active incidents for all three providers and maintenance that is in progress or starts within 7 days (Claude and GitHub; OpenAI publishes none). The page reads these live from the providers' public APIs every 60 seconds, so they are not part of `status.json`.
 
 If OpenAI adds a status component, the smoke test warns that it is unassigned. Add it to `OPENAI_COMPONENT_GROUPS` in `src/components.js`. Claude and GitHub components go in `CLAUDE_COMPONENT_MAP` and `GITHUB_COMPONENT_MAP` there; map a component to `null` to ignore it. Each service must have exactly one live source component, or the fetch fails.
 
