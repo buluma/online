@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-17T21:59:37.346Z",
-  "startDate": "09-19",
+  "updated": "2026-12-18T05:12:38.864Z",
+  "startDate": "09-20",
   "dates": [
-    "09-19",
     "09-20",
     "09-21",
     "09-22",
@@ -91,7 +90,8 @@
     "12-14",
     "12-15",
     "12-16",
-    "12-17"
+    "12-17",
+    "12-18"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -119,31 +119,31 @@
   },
   "claudeDaily": {
     "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "claude.ai": "gggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygogggggg",
-    "Claude Code": "gggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggogggggg",
-    "platform.claude.com": "ggggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggg",
-    "Claude Cowork": "gggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggogggggg",
+    "claude.ai": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggg",
+    "Claude Code": "ggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggg",
+    "platform.claude.com": "gggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggg",
+    "Claude Cowork": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ggggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggg",
-    "ChatGPT": "gggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyy",
-    "Codex": "ggggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyyggg",
+    "OpenAI APIs": "gggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggygggg",
+    "ChatGPT": "ggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyyg",
+    "Codex": "gggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "gggggggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "ggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "ggggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggg",
-    "Git Operations": "ggggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggggg",
-    "Actions": "ggggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggggggg",
-    "Copilot": "gggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggggg",
-    "Webhooks": "gggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygggg",
-    "Issues": "ggggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggggg",
-    "Pull Requests": "gygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggggg",
-    "Packages": "gggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggggg",
-    "Pages": "ggggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggggg",
+    "GitHub API": "gggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggggg",
+    "Git Operations": "gggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggggg",
+    "Actions": "gggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggg",
+    "Copilot": "ggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggggg",
+    "Webhooks": "ggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggggg",
+    "Issues": "gggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggggg",
+    "Pull Requests": "ygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggggggg",
+    "Packages": "ggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggggggg",
+    "Pages": "gggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ggggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggggg"
+    "Copilot AI Model Providers": "gggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggggggg"
   },
   "uptime": {
     "claude.ai": 99.63,
@@ -170,6 +170,9 @@
     "Copilot AI Model Providers": 99.98
   },
   "oaiIncidents": {
+    "12-18": [
+      "Elevated errors with ChatGPT Work conversations"
+    ],
     "12-17": [
       "Elevated errors with ChatGPT conversations"
     ],
@@ -357,9 +360,6 @@
     "09-22": [
       "Elevated Error Rates for ChatGPT Work, across Plus, Pro, Business, Enterprise and Education plans.",
       "Increased error rate for Plus and Pro users."
-    ],
-    "09-19": [
-      "Overbilling for OpenAI-hosted containers in the Agent API"
     ]
   },
   "githubIncidents": {
@@ -1309,14 +1309,14 @@
         "titles": [
           "Mobile users unable to see Work Mode and the Model Picker"
         ]
-      },
-      "09-19": {
-        "titles": [
-          "Overbilling for OpenAI-hosted containers in the Agent API"
-        ]
       }
     },
     "ChatGPT": {
+      "12-18": {
+        "titles": [
+          "Elevated errors with ChatGPT Work conversations"
+        ]
+      },
       "12-17": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
@@ -1552,11 +1552,6 @@
         "titles": [
           "Elevated Error Rates for ChatGPT Work, across Plus, Pro, Business, Enterprise and Education plans.",
           "Increased error rate for Plus and Pro users."
-        ]
-      },
-      "09-19": {
-        "titles": [
-          "Overbilling for OpenAI-hosted containers in the Agent API"
         ]
       }
     },
