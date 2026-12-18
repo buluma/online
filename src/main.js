@@ -7,6 +7,7 @@ import {
   liveOpenAIGroupStatus,
 } from "./components.js";
 import { collectNotices } from "./incidents.js";
+import { rangeUptime } from "./uptime.js";
 /** @typedef {import("./types.js").StatusData} StatusData */
 import {
   TOTAL_DAYS,
@@ -253,13 +254,8 @@ function createStars() {
 }
 
 function calcAvg(days) {
-  const skip = TOTAL_DAYS - days;
   function serviceAverage(daily) {
-    const slice = daily.slice(skip);
-    let total = 0;
-    for (let i = 0; i < slice.length; i++)
-      total += UPTIME_SCORE[slice[i]] || 100;
-    return total / slice.length;
+    return rangeUptime(daily, days, UPTIME_SCORE);
   }
   const cAvg =
     RACES.reduce(
@@ -639,6 +635,10 @@ function applyDays(days) {
       parseInt(button.dataset.days, 10) === days,
     );
   });
+  // Card percentages depend on the range, so rebuild the cards and re-collect
+  // the bar rows before hiding the out-of-range cells.
+  buildCards();
+  dataRows = Array.from(document.querySelectorAll(".bars, .ov-bars"));
   dataRows.forEach(function (row) {
     row.style.gridTemplateColumns = "repeat(" + days + ",1fr)";
     for (let i = 0; i < row.children.length; i++)
@@ -728,8 +728,9 @@ function buildCards() {
     const unscored = UNSCORED_RACES.includes(race);
     const cData = getClaudeDaily(race.c);
     const oData = getOpenAIDaily(race.o);
-    const cUptime = UPTIME[race.c];
-    const oUptime = UPTIME[race.o];
+    // Same per-day estimate as the scoreboard, over the selected range.
+    const cUptime = rangeUptime(cData, currentDays, UPTIME_SCORE);
+    const oUptime = rangeUptime(oData, currentDays, UPTIME_SCORE);
     const diff = Math.abs(cUptime - oUptime);
     const winner = cUptime === oUptime ? "t" : cUptime > oUptime ? "c" : "o";
     const winnerLabel =
@@ -757,8 +758,6 @@ function buildCards() {
       '</div><div class="right">' +
       winnerLabel +
       (diff > 0 ? " (+" + diff.toFixed(2) + "%)" : "") +
-      // Uptime figures are the providers' 90-day numbers; bars follow the selected range.
-      '<span class="card-tag">90d uptime</span>' +
       "</div></div>" +
       '<div class="card-bars">' +
       '<div class="brand-tag c">' +
