@@ -101,7 +101,7 @@
       <p>90-day snapshot from <code>status.claude.com</code>, <code>status.openai.com</code> and <code>githubstatus.com</code>. Historical bars mirror each provider’s published daily uptime view; active current-day incidents are escalated live from provider summary APIs.</p>
       <h4>Components</h4>
       <ul>
-        <li><strong>Claude:</strong> Claude API, claude.ai, Claude Code</li>
+        <li><strong>Claude:</strong> Claude API (api.anthropic.com only; cloud-platform listings are excluded), claude.ai, Claude Code</li>
         <li><strong>OpenAI:</strong> OpenAI APIs, ChatGPT, Codex</li>
         <li><strong>GitHub:</strong> GitHub API, Git Operations, Actions</li>
       </ul>
@@ -114,7 +114,7 @@
         <li><strong>Blue:</strong> Maintenance</li>
       </ul>
       <h4>Scoring</h4>
-      <p>Each day is a weighted head-to-head. API and Chat carry 3x weight, Code carries 2x. Per-service scores: Operational 100%, Degraded 60%, Partial 30%, Major 0%, Maintenance 80%. Highest weighted sum wins the day.</p>
+      <p>Each day is a weighted head-to-head. API and Chat carry 3x weight, Code carries 2x. Per-service scores: Operational 100%, Degraded 60%, Partial 30%, Major 0%, Maintenance 80%. Highest weighted sum wins the day. The Government card (Claude for Government vs OpenAI FedRAMP) is shown for comparison only and does not count toward the score.</p>
       <h4>Ties</h4>
       <p>Equal weighted scores = tie, no winner. Most ties are days where every service on both sides is fully operational (both score 8/8).</p>
       <h4>Limitations</h4>

@@ -81,6 +81,7 @@
   .uptime-card{background:var(--surface);border:1px solid var(--border);overflow:hidden}
   .uptime-card:hover{border-color:var(--muted)}
   .uptime-card.full{grid-column:1/-1}
+  .card-tag{font-size:.4rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-left:.4rem;font-weight:400}
   .card-status{display:flex;align-items:center;justify-content:space-between;padding:.45rem .7rem;border-bottom:1px solid var(--border)}
   .card-status .left{display:flex;align-items:center;gap:.3rem;font-size:.7rem;font-weight:600}
   .card-status .left .dot{width:6px;height:6px;border-radius:50%}
