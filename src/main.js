@@ -102,6 +102,10 @@ const RACES = [
   { title: "CHAT", c: "claude.ai", o: "ChatGPT" },
   { title: "CODE", c: "Claude Code", o: "Codex" },
 ];
+// Shown as cards but left out of scoring, so the headline race stays API/CHAT/CODE.
+const UNSCORED_RACES = [
+  { title: "GOV", c: "Claude for Government", o: "FedRAMP" },
+];
 const MONTHS = [
   "Jan",
   "Feb",
@@ -714,7 +718,8 @@ function buildOverview(cAgg, cPerDay, oAgg, oPerDay) {
 
 function buildCards() {
   els.cards.replaceChildren();
-  RACES.forEach(function (race, index) {
+  RACES.concat(UNSCORED_RACES).forEach(function (race, index) {
+    const unscored = UNSCORED_RACES.includes(race);
     const cData = getClaudeDaily(race.c);
     const oData = getOpenAIDaily(race.o);
     const cUptime = UPTIME[race.c];
@@ -735,13 +740,15 @@ function buildCards() {
           : "var(--muted)";
     const card = document.createElement("div");
 
-    card.className = "uptime-card" + (index === 0 ? " full" : "");
+    card.className = "uptime-card" + (index === 0 || unscored ? " full" : "");
     card.innerHTML =
       '<div class="card-status"><div class="left"><span class="dot" style="background:' +
       winnerColor +
       '"></span><span>' +
       race.title +
-      '</span></div><div class="right">' +
+      "</span>" +
+      (unscored ? '<span class="card-tag">not scored</span>' : "") +
+      '</div><div class="right">' +
       winnerLabel +
       (diff > 0 ? " (+" + diff.toFixed(2) + "%)" : "") +
       "</div></div>" +

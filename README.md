@@ -9,7 +9,7 @@ A GitHub Action fetches status data every 3 hours from the providers' public sta
 The site pulls a 90-day rolling window of per-service status from `status.claude.com`, `status.openai.com`, and `githubstatus.com`. Daily statuses are normalized into compact status strings and turned into:
 
 - aggregate health bars
-- per-category comparison cards
+- per-category comparison cards, plus an unscored Government card (Claude for Government vs OpenAI FedRAMP)
 - weighted daily winners
 - streaks, ties, and comeback moments
 
