@@ -276,6 +276,14 @@ function serviceUptime(side, serviceName, days) {
   return rangeUptime(daily, days, UPTIME_SCORE);
 }
 
+// GitHub services use minutes only when all of them have minute data.
+function githubUptime(serviceName, days) {
+  if (G_NAMES.every((name) => hasMinuteData(GITHUB_DETAILS[name]))) {
+    return minuteUptime(GITHUB_DETAILS[serviceName], DATES, days);
+  }
+  return rangeUptime(getGitHubDaily(serviceName), days, UPTIME_SCORE);
+}
+
 function calcAvg(days) {
   const cAvg =
     RACES.reduce((sum, race) => sum + serviceUptime("c", race.c, days), 0) /
@@ -652,9 +660,10 @@ function applyDays(days) {
       parseInt(button.dataset.days, 10) === days,
     );
   });
-  // Card percentages depend on the range, so rebuild the cards and re-collect
+  // Card and GitHub percentages depend on the range, so rebuild them and re-collect
   // the bar rows before hiding the out-of-range cells.
   buildCards();
+  buildGitHubSection();
   dataRows = Array.from(document.querySelectorAll(".bars, .ov-bars"));
   dataRows.forEach(function (row) {
     row.style.gridTemplateColumns = "repeat(" + days + ",1fr)";
@@ -1352,9 +1361,7 @@ function buildGitHubSection() {
   // Compute combined uptime
   let weightedSum = 0;
   names.forEach(function (name, idx) {
-    const daily = getGitHubDaily(name);
-    const score = UPTIME[name] || 100;
-    weightedSum += weights[idx] * score;
+    weightedSum += weights[idx] * githubUptime(name, currentDays);
   });
   const combinedUptime = (weightedSum / totalWeight).toFixed(2);
 
@@ -1368,9 +1375,9 @@ function buildGitHubSection() {
       : worst;
   }, "g");
 
-  // Count incident days
+  // Count incident days in the selected range
   let incidentDays = 0;
-  for (var i = 0; i < TOTAL_DAYS; i++) {
+  for (var i = TOTAL_DAYS - currentDays; i < TOTAL_DAYS; i++) {
     var hasIncident = false;
     names.forEach(function (name) {
       var daily = getGitHubDaily(name);
@@ -1383,7 +1390,7 @@ function buildGitHubSection() {
   var servicesHtml = "";
   names.forEach(function (name, idx) {
     var daily = getGitHubDaily(name);
-    var uptime = UPTIME[name] || 100;
+    var uptime = githubUptime(name, currentDays);
     var bars = renderBars(daily, "g", name);
     var status = CURRENT_STATUS[name] || "g";
     var statusLabel = STATUS_LABELS[status] || "Operational";
@@ -1415,7 +1422,7 @@ function buildGitHubSection() {
     '<div class="gh-summary">' +
     '<div class="gh-stat"><div class="gh-stat-val" style="color:var(--github-lt)">' +
     combinedUptime +
-    '%</div><div class="gh-stat-label">Combined 90-day uptime</div></div>' +
+    '%</div><div class="gh-stat-label">Combined uptime</div></div>' +
     '<div class="gh-stat"><div class="gh-stat-val"><span class="gh-svc-dot" style="background:' +
     dotColor +
     ';display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px"></span>' +
