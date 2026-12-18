@@ -1,4 +1,5 @@
 import { SEED_DATA } from "./data.js";
+import { escAttr, escHtml } from "./escape.js";
 /** @typedef {import("./types.js").StatusData} StatusData */
 import {
   TOTAL_DAYS,
@@ -347,13 +348,6 @@ function calcAvg(days) {
     "%";
 }
 
-function escAttr(value) {
-  return String(value || "")
-    .replace(/&/g, "&amp;")
-    .replace(/"/g, "&quot;")
-    .replace(/</g, "&lt;");
-}
-
 function renderBars(data, side, serviceName) {
   const padded = (data || "") + "g".repeat(TOTAL_DAYS);
   const sourceData =
@@ -397,17 +391,17 @@ function renderBars(data, side, serviceName) {
       }
       return (
         '<div class="day ' +
-        status +
+        escAttr(status) +
         '" data-side="' +
         side +
         '" data-service="' +
         escAttr(serviceName) +
         '" data-date="' +
-        date +
+        escAttr(date) +
         '" data-status="' +
         (STATUS_LABELS[status] || "Operational") +
         '" data-color="' +
-        status +
+        escAttr(status) +
         '" data-incidents="' +
         escAttr(incidents) +
         '" data-duration="' +
@@ -475,7 +469,7 @@ function showTip(el) {
         '<div class="tip-svc"><span class="ts-dot" style="background:' +
         STATUS_COLORS[service.status] +
         '"></span>' +
-        service.name +
+        escHtml(service.name) +
         ": " +
         (STATUS_LABELS[service.status] || "OK") +
         "</div>";
@@ -485,8 +479,8 @@ function showTip(el) {
       '<div class="tip-status"><span class="td" style="background:' +
       STATUS_COLORS[color] +
       '"></span>' +
-      (el.dataset.status || "Operational") +
-      (el.dataset.duration ? " • " + el.dataset.duration : "") +
+      escHtml(el.dataset.status || "Operational") +
+      (el.dataset.duration ? " • " + escHtml(el.dataset.duration) : "") +
       "</div>";
     if (el.dataset.incidents) {
       html += '<div class="tip-incidents"><div class="tip-lbl">Related</div>';
@@ -495,7 +489,7 @@ function showTip(el) {
           '<div class="tip-incident"><span style="width:4px;height:4px;border-radius:50%;background:' +
           STATUS_COLORS[color] +
           ';flex-shrink:0;margin-top:3px"></span>' +
-          item +
+          escHtml(item) +
           "</div>";
       });
       html += "</div>";
@@ -756,15 +750,15 @@ function buildOverview(cAgg, cPerDay, oAgg, oPerDay) {
           .join("||");
         return (
           '<div class="day ' +
-          status +
+          escAttr(status) +
           '" data-ov="1" data-side="' +
           side +
           '" data-date="' +
-          DATES[index] +
+          escAttr(DATES[index]) +
           '" data-svcs="' +
-          services +
+          escAttr(services) +
           '" data-color="' +
-          status +
+          escAttr(status) +
           '"></div>'
         );
       })
@@ -1176,7 +1170,7 @@ function buildTimeline(dayWinners, runDiff, cPerDay, oPerDay) {
       '" data-tl-idx="' +
       i +
       '" data-tl-date="' +
-      DATES[skip + i] +
+      escAttr(DATES[skip + i]) +
       '" data-tl-winner="' +
       winLabel +
       '" data-tl-score="' +
