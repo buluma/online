@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:40:54.312Z",
+  "updated": "2026-12-18T14:07:22.964Z",
   "startDate": "09-20",
   "dates": [
     "09-20",
@@ -95,8 +95,8 @@
   ],
   "currentStatus": {
     "claude.ai": "g",
-    "Claude API": "g",
     "platform.claude.com": "g",
+    "Claude API": "g",
     "Claude Code": "g",
     "Claude Cowork": "g",
     "Claude for Government": "g",
@@ -118,7 +118,7 @@
     "Copilot AI Model Providers": "g"
   },
   "claudeDaily": {
-    "Claude API": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+    "Claude API": "ggoggggggygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggg",
     "claude.ai": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggg",
     "Claude Code": "ggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggg",
     "platform.claude.com": "gggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggg",
@@ -127,7 +127,7 @@
   },
   "openaiDaily": {
     "OpenAI APIs": "gggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggygggg",
-    "ChatGPT": "ggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyygyg",
+    "ChatGPT": "ggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyyg",
     "Codex": "gggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "ggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
@@ -148,7 +148,7 @@
   "uptime": {
     "claude.ai": 99.63,
     "platform.claude.com": 99.85,
-    "Claude API": 100,
+    "Claude API": 99.82,
     "Claude Code": 99.79,
     "Claude Cowork": 99.84,
     "Claude for Government": 100,
