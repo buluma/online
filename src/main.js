@@ -644,6 +644,9 @@ function applyDays(days) {
     for (let i = 0; i < row.children.length; i++)
       row.children[i].hidden = i < skip;
   });
+  // The overview is built once per render; only its start label follows the range.
+  const overviewStart = document.getElementById("ov-start");
+  if (overviewStart) overviewStart.textContent = days + " days ago";
   calcAvg(days);
   computeAndRenderStandings(days);
 }
@@ -708,7 +711,9 @@ function buildOverview(cAgg, cPerDay, oAgg, oPerDay) {
     '</div><div class="ov-label">' +
     O_SM +
     " OpenAI</div></div>" +
-    '<div class="ov-meta"><div class="ov-time">90 days ago</div>' +
+    '<div class="ov-meta"><div class="ov-time" id="ov-start">' +
+    currentDays +
+    " days ago</div>" +
     '<div class="ov-legend">' +
     '<div class="lg"><span class="sw" style="background:var(--green)"></span>OK</div>' +
     '<div class="lg"><span class="sw" style="background:var(--yellow)"></span>Degraded</div>' +
@@ -752,6 +757,8 @@ function buildCards() {
       '</div><div class="right">' +
       winnerLabel +
       (diff > 0 ? " (+" + diff.toFixed(2) + "%)" : "") +
+      // Uptime figures are the providers' 90-day numbers; bars follow the selected range.
+      '<span class="card-tag">90d uptime</span>' +
       "</div></div>" +
       '<div class="card-bars">' +
       '<div class="brand-tag c">' +
@@ -1389,7 +1396,7 @@ function buildGitHubSection() {
     '<div class="gh-summary">' +
     '<div class="gh-stat"><div class="gh-stat-val" style="color:var(--github-lt)">' +
     combinedUptime +
-    '%</div><div class="gh-stat-label">Combined Uptime</div></div>' +
+    '%</div><div class="gh-stat-label">Combined 90-day uptime</div></div>' +
     '<div class="gh-stat"><div class="gh-stat-val"><span class="gh-svc-dot" style="background:' +
     dotColor +
     ';display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px"></span>' +
