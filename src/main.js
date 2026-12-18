@@ -1596,7 +1596,10 @@ async function refreshCurrentStatus(shouldRender) {
       updateTimestamp();
       applyDays(currentDays);
     }
-  } catch (e) {}
+  } catch (e) {
+    // Keep showing the last known status; the page stays usable without the live summaries.
+    console.warn("Live status refresh failed:", e);
+  }
 }
 
 async function loadLiveData() {
