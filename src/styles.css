@@ -187,6 +187,18 @@
   .loading.error span{color:var(--orange)}
   .data-source{font-size:.45rem;color:var(--muted);text-align:center;margin-top:.5rem;opacity:.7}
   .data-source.stale{color:var(--orange)}
+  /* Live incident and maintenance banner */
+  .notices{display:flex;flex-direction:column;gap:2px;margin-bottom:.6rem}
+  .notices[hidden]{display:none}
+  .notice{display:flex;align-items:baseline;gap:.45rem;background:var(--surface);border:1px solid var(--border);
+    border-left:3px solid var(--yellow);padding:.3rem .55rem;font-size:.55rem;line-height:1.4;min-width:0}
+  .notice.major,.notice.critical{border-left-color:var(--red)}
+  .notice.minor{border-left-color:var(--orange)}
+  .notice.maintenance{border-left-color:var(--blue)}
+  .notice-provider{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.45rem;color:var(--muted-lt);flex-shrink:0}
+  .notice a{color:var(--text);text-decoration:none;overflow-wrap:anywhere}
+  .notice a:hover{text-decoration:underline}
+  .notice-status{color:var(--muted-lt);margin-left:auto;flex-shrink:0;text-align:right}
   /* Controls bar — inside scoreboard on desktop */
   .controls{display:flex;align-items:center;gap:0;border-top:1px solid var(--border);padding:0;width:100%;box-sizing:border-box}
   .ctrl-group{display:flex;align-items:center;gap:0;flex:1}
