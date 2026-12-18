@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:07:22.964Z",
+  "updated": "2026-12-18T14:58:40.968Z",
   "startDate": "09-20",
   "dates": [
     "09-20",
@@ -1179,346 +1179,493 @@
         "titles": [
           "Elevated errors with Responses API background mode",
           "Elevated error rates across ChatGPT, Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-14": {
         "titles": [
           "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
           "Elevated error rates in ChatGPT, Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-08": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-01": {
         "titles": [
           "Errors viewing API usage"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-19": {
         "titles": [
           "Elevated error rates for gpt-6 Luna API requests",
           "Costs API data is delayed"
-        ]
+        ],
+        "partialMinutes": 20,
+        "majorMinutes": 0
       },
       "11-16": {
         "titles": [
           "Delayed Costs Data in the Compliance API"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-12": {
         "titles": [
           "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-11": {
         "titles": [
           "Elevated errors affecting logins, sign-ups, and ChatGPT features"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-10": {
         "titles": [
           "Incorrect cost data in Costs API exports"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-09": {
         "titles": [
           "Elevated Errors On API"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-30": {
         "titles": [
           "Elevated errors for GPT Image 2 API image edits"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-27": {
         "titles": [
           "6.1 Sol Degraded Model Performance"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-26": {
         "titles": [
           "Elevated error rates for Ads POST requests"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-23": {
         "titles": [
           "New Ad Accounts failing to provision admins"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-22": {
         "titles": [
           "Elevated ChatGPT conversation and Responses API errors"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-21": {
         "titles": [
           "Elevated error rates for gpt-5.6-luna API requests",
           "Degraded performance in ChatGPT, Codex, and APIs"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-19": {
         "titles": [
           "File Download errors"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-16": {
         "titles": [
           "Delayed Costs data in the Compliance API"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-14": {
         "titles": [
           "Limited availability on gpt-image-2.5-flare and gpt-image-2.5-sunburst"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-13": {
         "titles": [
           "Degraded performance in GPT-6.1 Sol Codex and Work mode"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-12": {
         "titles": [
           "Delayed Costs data in the Compliance API"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-06": {
         "titles": [
           "Errors processing large PDFs in the Responses API",
           "Elevated errors across ChatGPT, Codex, and the API including the Agents API"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-01": {
         "titles": [
           "Issues with login, signup, and ads"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "09-30": {
         "titles": [
           "Elevated latency for some API requests"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "09-25": {
         "titles": [
           "Issues with Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "09-23": {
         "titles": [
           "Mobile users unable to see Work Mode and the Model Picker"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
+      },
+      "10-20": {
+        "titles": [],
+        "partialMinutes": 60,
+        "majorMinutes": 0
+      },
+      "12-04": {
+        "titles": [],
+        "partialMinutes": 74,
+        "majorMinutes": 0
+      },
+      "12-05": {
+        "titles": [],
+        "partialMinutes": 30,
+        "majorMinutes": 0
       }
     },
     "ChatGPT": {
       "12-18": {
         "titles": [
           "Elevated errors with ChatGPT Work conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-17": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-16": {
         "titles": [
           "Some private plugin skills may not load in ChatGPT",
           "Delays opening and sharing files in ChatGPT"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-15": {
         "titles": [
           "Elevated error rates across ChatGPT, Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-14": {
         "titles": [
           "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
           "Elevated error rates in ChatGPT, Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-11": {
         "titles": [
           "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
           "Elevated errors with Codex and ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-10": {
         "titles": [
           "Elevated errors with ChatGPT web and Codex Web"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-08": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-07": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-06": {
         "titles": [
           "Delayed sign-in verification in ChatGPT",
           "Elevated errors in ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-05": {
         "titles": [
           "Elevated error rates in the Agents API"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-02": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-01": {
         "titles": [
           "Degraded performance with Dots and Chat",
           "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-30": {
         "titles": [
           "Elevated errors in ChatGPT",
           "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex"
-        ]
+        ],
+        "partialMinutes": 23,
+        "majorMinutes": 0
       },
       "11-26": {
         "titles": [
           "Elevated errors with Codex GitHub reviews and pull request merges"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-25": {
         "titles": [
           "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-23": {
         "titles": [
           "Elevated errors with GPT-6 conversations on paid ChatGPT plans"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-18": {
         "titles": [
           "Elevated conversation errors for Free and Go users"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-14": {
         "titles": [
           "Elevated errors with ChatGPT billing and Ads billing",
           "Elevated errors affecting the Microsoft 365 connector"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-13": {
         "titles": [
           "Sites: Publishing failing"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-12": {
         "titles": [
           "Unable to start new Workspace Agent runs"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 513
       },
       "11-11": {
         "titles": [
           "Elevated errors affecting logins, sign-ups, and ChatGPT features"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 70
       },
       "11-09": {
         "titles": [
           "Elevated Errors On API",
           "Elevated ChatGPT Conversation Errors"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-08": {
         "titles": [
           "Elevated errors with image generation"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-06": {
         "titles": [
           "ChatGPT Work and Dots Errors"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-05": {
         "titles": [
           "Elevated error rates across paid ChatGPT plans"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-03": {
         "titles": [
           "File upload errors in ChatGPT"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-30": {
         "titles": [
           "Elevated errors with search in Dots, ChatGPT Work, and certain ChatGPT thinking experiences"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-23": {
         "titles": [
           "Degraded experience with ChatGPT app connections using CIMD"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-22": {
         "titles": [
           "Elevated ChatGPT conversation and Responses API errors"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-21": {
         "titles": [
           "Degraded performance in ChatGPT, Codex, and APIs"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-20": {
         "titles": [
           "Authentication errors for some users"
-        ]
+        ],
+        "partialMinutes": 60,
+        "majorMinutes": 0
       },
       "10-19": {
         "titles": [
           "File Download errors"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-15": {
         "titles": [
           "Widespread feature degradation"
-        ]
+        ],
+        "partialMinutes": 170,
+        "majorMinutes": 0
       },
       "10-14": {
         "titles": [
           "Degraded performance in Codex and ChatGPT Work"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-13": {
         "titles": [
           "Degraded performance in GPT-6.1 Sol Codex and Work mode"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-10": {
         "titles": [
           "Some ChatGPT content may be unavailable on Android"
-        ]
+        ],
+        "partialMinutes": 27,
+        "majorMinutes": 0
       },
       "10-09": {
         "titles": [
           "Workspace admins may be unable to manage plugins"
-        ]
+        ],
+        "partialMinutes": 179,
+        "majorMinutes": 0
       },
       "10-08": {
         "titles": [
           "Some APAC users are seeing errors in ChatGPT Work, conversations, and GPTs."
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-07": {
         "titles": [
           "Workspace Agents Degraded and Responses Impacted"
-        ]
+        ],
+        "partialMinutes": 382,
+        "majorMinutes": 0
       },
       "10-06": {
         "titles": [
@@ -1529,106 +1676,149 @@
           "Elevated Work Mode errors",
           "Elevated errors in API Platform login and administration APIs.",
           "Elevated errors in ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-01": {
         "titles": [
           "Elevated errors in ChatGPT Space Pages",
           "Issues with login, signup, and ads"
-        ]
+        ],
+        "partialMinutes": 53,
+        "majorMinutes": 0
       },
       "09-30": {
         "titles": [
           "Elevated error rates for ChatGPT Pro and Plus users"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "09-23": {
         "titles": [
           "Mobile users unable to see Work Mode and the Model Picker",
           "Elevated Error Rates for ChatGPT across Plus and Pro plans."
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "09-22": {
         "titles": [
           "Elevated Error Rates for ChatGPT Work, across Plus, Pro, Business, Enterprise and Education plans.",
           "Increased error rate for Plus and Pro users."
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       }
     },
     "Codex": {
       "12-15": {
         "titles": [
           "Elevated error rates across ChatGPT, Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-14": {
         "titles": [
           "Elevated error rates in ChatGPT, Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-11": {
         "titles": [
           "Elevated errors with Codex and ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-08": {
         "titles": [
           "Elevated errors with ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-07": {
         "titles": [
           "Intermittent errors starting and resuming Codex Cloud tasks"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "12-01": {
         "titles": [
           "Degraded performance with Dots and Chat"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "11-26": {
         "titles": [
           "Elevated errors with Codex GitHub reviews and pull request merges"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-21": {
         "titles": [
           "Degraded performance in ChatGPT, Codex, and APIs"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-14": {
         "titles": [
           "Degraded performance in Codex and ChatGPT Work"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-13": {
         "titles": [
           "Degraded performance in GPT-6.1 Sol Codex and Work mode"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-07": {
         "titles": [
           "Degraded performance in Codex and Work mode: Dot turn failures, delayed responses, and reduced proactivity",
           "Dot in Codex may fail to create new threads",
           "Unable to create new ChatGPT Work threads in latest version of desktop app"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-06": {
         "titles": [
           "Elevated errors across ChatGPT, Codex, and the API including the Agents API",
           "Elevated Work Mode errors",
           "Elevated error rates in Codex Cloud"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "09-25": {
         "titles": [
           "Issues with Codex"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 56
       },
       "09-23": {
         "titles": [
           "Mobile users unable to see Work Mode and the Model Picker"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
+      },
+      "10-20": {
+        "titles": [],
+        "partialMinutes": 60,
+        "majorMinutes": 0
       }
     },
     "Sora": {},
@@ -1636,22 +1826,30 @@
       "10-21": {
         "titles": [
           "Elevated FedRAMP API error rates for Astra and Sol"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-08": {
         "titles": [
           "Elevated errors with GPT-5.6 Instant in FedRAMP workspaces"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-06": {
         "titles": [
           "Elevated errors in ChatGPT conversations"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       },
       "10-02": {
         "titles": [
           "Issues with data analysis and file creation in ChatGPT"
-        ]
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
       }
     }
   },
