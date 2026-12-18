@@ -6,6 +6,7 @@ import {
   OPENAI_COMPONENT_GROUPS,
   liveOpenAIGroupStatus,
 } from "./components.js";
+import { collectNotices } from "./incidents.js";
 /** @typedef {import("./types.js").StatusData} StatusData */
 import {
   TOTAL_DAYS,
@@ -1489,11 +1490,22 @@ async function fetchJSON(url) {
 
 async function refreshCurrentStatus(shouldRender) {
   try {
-    const [claudeSummary, openaiSummary, githubSummary] = await Promise.all([
+    const [claudeSummary, openaiSummary, githubSummary, openaiIncidents] = await Promise.all([
       fetchJSON("https://status.claude.com/api/v2/summary.json"),
       fetchJSON("https://status.openai.com/api/v2/summary.json"),
       fetchJSON("https://www.githubstatus.com/api/v2/summary.json"),
+      // OpenAI's summary has no incidents; without this the banner just omits OpenAI.
+      fetchJSON("https://status.openai.com/api/v2/incidents.json").catch(function () {
+        return null;
+      }),
     ]);
+    renderNotices(
+      collectNotices({
+        claude: claudeSummary,
+        openaiIncidents: openaiIncidents,
+        github: githubSummary,
+      }),
+    );
     const nextStatus = { ...CURRENT_STATUS };
     (claudeSummary.components || []).forEach(function (component) {
       const serviceName = CLAUDE_COMPONENT_MAP[component.name];
@@ -1529,6 +1541,47 @@ async function refreshCurrentStatus(shouldRender) {
     // Keep showing the last known status; the page stays usable without the live summaries.
     console.warn("Live status refresh failed:", e);
   }
+}
+
+function fmtNoticeTime(iso) {
+  return new Date(iso).toLocaleString(undefined, {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    timeZoneName: "short",
+  });
+}
+
+// Built with textContent: titles are provider-written text.
+/** @param {import("./incidents.js").Notice[]} notices */
+function renderNotices(notices) {
+  const box = document.getElementById("notices");
+  if (!box) return;
+  box.replaceChildren(
+    ...notices.map(function (notice) {
+      const row = document.createElement("div");
+      row.className = "notice " + notice.impact;
+      const provider = document.createElement("span");
+      provider.className = "notice-provider";
+      provider.textContent = notice.provider;
+      const link = document.createElement("a");
+      link.href = notice.url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent =
+        (notice.kind === "maintenance" ? "Maintenance: " : "") + notice.title;
+      const status = document.createElement("span");
+      status.className = "notice-status";
+      status.textContent = notice.startsAt
+        ? "starts " + fmtNoticeTime(notice.startsAt)
+        : notice.status;
+      row.append(provider, link, status);
+      return row;
+    }),
+  );
+  box.hidden = notices.length === 0;
 }
 
 async function loadLiveData() {
