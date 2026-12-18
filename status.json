@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:58:40.968Z",
+  "updated": "2026-12-18T19:43:57.470Z",
   "startDate": "09-20",
   "dates": [
     "09-20",
@@ -118,16 +118,16 @@
     "Copilot AI Model Providers": "g"
   },
   "claudeDaily": {
-    "Claude API": "ggoggggggygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggg",
-    "claude.ai": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggg",
-    "Claude Code": "ggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggg",
+    "Claude API": "ggoggggggygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggo",
+    "claude.ai": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggo",
+    "Claude Code": "ggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggo",
     "platform.claude.com": "gggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggg",
-    "Claude Cowork": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggg",
+    "Claude Cowork": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggo",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
     "OpenAI APIs": "gggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggygggg",
-    "ChatGPT": "ggyygggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyyg",
+    "ChatGPT": "ggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyggyygyy",
     "Codex": "gggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "ggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
@@ -171,6 +171,7 @@
   },
   "oaiIncidents": {
     "12-18": [
+      "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
       "Elevated errors with ChatGPT Work conversations"
     ],
     "12-17": [
@@ -411,6 +412,7 @@
     "11-27": 15,
     "12-07": 153,
     "12-11": 84,
+    "12-18": 15,
     "11-16": 150
   },
   "claudeDetails": {
@@ -550,6 +552,13 @@
         "majorMinutes": 0,
         "events": [
           "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
+        ]
+      },
+      "12-18": {
+        "partialMinutes": 5,
+        "majorMinutes": 0,
+        "events": [
+          "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
         ]
       }
     },
@@ -792,6 +801,13 @@
         "events": [
           "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
         ]
+      },
+      "12-18": {
+        "partialMinutes": 5,
+        "majorMinutes": 0,
+        "events": [
+          "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
+        ]
       }
     },
     "Claude Code": {
@@ -932,6 +948,13 @@
         "majorMinutes": 0,
         "events": [
           "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
+        ]
+      },
+      "12-18": {
+        "partialMinutes": 5,
+        "majorMinutes": 0,
+        "events": [
+          "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
         ]
       }
     },
@@ -1169,6 +1192,13 @@
         "events": [
           "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
         ]
+      },
+      "12-18": {
+        "partialMinutes": 5,
+        "majorMinutes": 0,
+        "events": [
+          "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
+        ]
       }
     },
     "Claude for Government": {}
@@ -1381,6 +1411,7 @@
     "ChatGPT": {
       "12-18": {
         "titles": [
+          "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
           "Elevated errors with ChatGPT Work conversations"
         ],
         "partialMinutes": 0,
