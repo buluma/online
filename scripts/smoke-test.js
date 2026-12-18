@@ -110,6 +110,8 @@ async function main() {
   assert(typeof data.claudeDaily === 'object', 'claudeDaily is object');
   assert(typeof data.openaiDaily === 'object', 'openaiDaily is object');
   assert(typeof data.uptime === 'object', 'uptime is object');
+  // The page formats these with toFixed, which throws on anything but a number.
+  assert(Object.values(data.uptime || {}).every(v => typeof v === 'number' && Number.isFinite(v)), 'uptime values are finite numbers');
   assert(typeof data.oaiIncidents === 'object', 'oaiIncidents is object');
   assert(typeof data.claudeMinutes === 'object', 'claudeMinutes is object');
   assert(typeof data.claudeDetails === 'object', 'claudeDetails is object');
