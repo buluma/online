@@ -7,7 +7,7 @@ import {
   liveOpenAIGroupStatus,
 } from "./components.js";
 import { collectNotices } from "./incidents.js";
-import { rangeUptime } from "./uptime.js";
+import { hasMinuteData, minuteUptime, rangeUptime } from "./uptime.js";
 /** @typedef {import("./types.js").StatusData} StatusData */
 import {
   TOTAL_DAYS,
@@ -253,27 +253,44 @@ function createStars() {
   }
 }
 
-function calcAvg(days) {
-  function serviceAverage(daily) {
-    return rangeUptime(daily, days, UPTIME_SCORE);
+// Outage minutes give the providers' own uptime formula. Use them only when
+// every compared service has them (the bundled fallback and older cached data
+// don't), so both sides are always measured the same way.
+function usesOutageMinutes() {
+  return RACES.concat(UNSCORED_RACES).every(function (race) {
+    return (
+      hasMinuteData(CLAUDE_DETAILS[race.c]) &&
+      hasMinuteData(OPENAI_DETAILS[race.o])
+    );
+  });
+}
+
+/** @param {"c" | "o"} side */
+function serviceUptime(side, serviceName, days) {
+  if (usesOutageMinutes()) {
+    const details = side === "c" ? CLAUDE_DETAILS : OPENAI_DETAILS;
+    return minuteUptime(details[serviceName], DATES, days);
   }
+  const daily =
+    side === "c" ? getClaudeDaily(serviceName) : getOpenAIDaily(serviceName);
+  return rangeUptime(daily, days, UPTIME_SCORE);
+}
+
+function calcAvg(days) {
   const cAvg =
-    RACES.reduce(
-      (sum, race) => sum + serviceAverage(getClaudeDaily(race.c)),
-      0,
-    ) / RACES.length;
+    RACES.reduce((sum, race) => sum + serviceUptime("c", race.c, days), 0) /
+    RACES.length;
   const oAvg =
-    RACES.reduce(
-      (sum, race) => sum + serviceAverage(getOpenAIDaily(race.o)),
-      0,
-    ) / RACES.length;
+    RACES.reduce((sum, race) => sum + serviceUptime("o", race.o, days), 0) /
+    RACES.length;
   els.cAvg.textContent = cAvg.toFixed(2) + "%";
   els.oAvg.textContent = oAvg.toFixed(2) + "%";
+  // Compare the displayed (rounded) figures so equal-looking numbers read as a tie.
+  const gap = Math.abs(Number(cAvg.toFixed(2)) - Number(oAvg.toFixed(2))).toFixed(2);
   els.delta.textContent =
-    (oAvg > cAvg ? "OpenAI" : "Claude") +
-    " leads by " +
-    Math.abs(cAvg - oAvg).toFixed(2) +
-    "%";
+    gap === "0.00"
+      ? "Tied"
+      : (oAvg > cAvg ? "OpenAI" : "Claude") + " leads by " + gap + "%";
 }
 
 function renderBars(data, side, serviceName) {
@@ -728,11 +745,14 @@ function buildCards() {
     const unscored = UNSCORED_RACES.includes(race);
     const cData = getClaudeDaily(race.c);
     const oData = getOpenAIDaily(race.o);
-    // Same per-day estimate as the scoreboard, over the selected range.
-    const cUptime = rangeUptime(cData, currentDays, UPTIME_SCORE);
-    const oUptime = rangeUptime(oData, currentDays, UPTIME_SCORE);
-    const diff = Math.abs(cUptime - oUptime);
-    const winner = cUptime === oUptime ? "t" : cUptime > oUptime ? "c" : "o";
+    // Same method as the scoreboard, over the selected range.
+    const cUptime = serviceUptime("c", race.c, currentDays);
+    const oUptime = serviceUptime("o", race.o, currentDays);
+    // Compare the displayed (rounded) figures so equal-looking numbers read as a tie.
+    const diff = Number(
+      Math.abs(Number(cUptime.toFixed(2)) - Number(oUptime.toFixed(2))).toFixed(2),
+    );
+    const winner = diff === 0 ? "t" : cUptime > oUptime ? "c" : "o";
     const winnerLabel =
       winner === "c"
         ? A_SM + " Claude leads"

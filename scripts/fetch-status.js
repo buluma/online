@@ -15,6 +15,7 @@ import {
   extractUptimeComponentCodes,
   extractGitHubHistory,
   extractOpenAIHistory,
+  extractOpenAIImpactMinutes,
   openAIFeedGroups,
   parseOpenAIFeed,
 } from "./provider-status.js";
@@ -293,6 +294,20 @@ async function main() {
         if (!titles.includes(entry.title)) titles.push(entry.title);
         oaiIncidents[entry.date] = titles;
       }
+    }
+  }
+
+  // Daily outage minutes, so the page can compute uptime for any range with
+  // OpenAI's own formula. Every entry gets minutes (0 when only titles exist).
+  const openaiMinutes = extractOpenAIImpactMinutes(openaiHtml, dates);
+  for (const serviceName of OPENAI_SERVICES) {
+    const details = openaiDetails[serviceName];
+    for (const detail of Object.values(details)) {
+      detail.partialMinutes = 0;
+      detail.majorMinutes = 0;
+    }
+    for (const [date, minutes] of Object.entries(openaiMinutes[serviceName] || {})) {
+      details[date] = { titles: [], ...details[date], ...minutes };
     }
   }
 
