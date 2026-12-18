@@ -6,6 +6,11 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from "fs";
 import { execFileSync } from "child_process";
 import { OPENAI_SERVICES, liveOpenAIGroupStatus } from "./openai-groups.js";
 import {
+  CLAUDE_COMPONENT_MAP,
+  GITHUB_COMPONENT_MAP,
+  findSharedServices,
+} from "../src/components.js";
+import {
   extractClaudeHistory,
   extractUptimeComponentCodes,
   extractGitHubHistory,
@@ -28,6 +33,14 @@ const UPTIME_SCORES = { g: 100, y: 99.5, o: 98, r: 95, b: 99 };
 const REQUIRED_DAILY_KEYS = ["claudeDaily", "openaiDaily", "githubDaily"];
 
 const VALID_STATUS_CHARS = new Set(["g", "y", "o", "r", "b"]);
+
+// Each service keeps only the last component that maps to it, so a shared
+// service would publish one arbitrary component's data under its name.
+function sharedSourceErrors(label, componentNames, map) {
+  return findSharedServices(componentNames, map).map(
+    (service) => `${label}: more than one component maps to "${service}"`,
+  );
+}
 
 function validateData(data) {
   const errors = [];
@@ -80,20 +93,6 @@ function validateData(data) {
   return errors;
 }
 
-const CLAUDE_COMPONENT_MAP = {
-  "claude.ai": "claude.ai",
-  "Claude Console (platform.claude.com)": "platform.claude.com",
-  "platform.claude.com (formerly console.anthropic.com)": "platform.claude.com",
-  "Claude API (api.anthropic.com)": "Claude API",
-  "Claude Code": "Claude Code",
-  "Claude Cowork": "Claude Cowork",
-  "Claude for Government": "Claude for Government",
-  "Claude Platform on AWS": "Claude API",
-  "Claude in Microsoft Foundry": "Claude API",
-  "Claude Models on Google Cloud (Anthropic managed)": "Claude API",
-  "Claude on Cloud Platforms": "Claude API",
-};
-
 const CLAUDE_SERVICES = [
   "Claude API",
   "claude.ai",
@@ -109,20 +108,6 @@ const TRACKED_CLAUDE_SERVICES = new Set([
   "Claude Code",
 ]);
 const TRACKED_OPENAI_SERVICES = new Set(["OpenAI APIs", "ChatGPT", "Codex"]);
-
-const GITHUB_COMPONENT_MAP = {
-  "API Requests": "GitHub API",
-  "Git Operations": "Git Operations",
-  Actions: "Actions",
-  Copilot: "Copilot",
-  Webhooks: "Webhooks",
-  Issues: "Issues",
-  "Pull Requests": "Pull Requests",
-  Packages: "Packages",
-  Pages: "Pages",
-  Codespaces: "Codespaces",
-  "Copilot AI Model Providers": "Copilot AI Model Providers",
-};
 
 const GITHUB_SERVICES = [
   "GitHub API",
@@ -382,7 +367,13 @@ async function main() {
   mkdirSync("public/data", { recursive: true });
   const outPath = "public/data/status.json";
 
-  const validationErrors = validateData(data);
+  const validationErrors = [
+    ...validateData(data),
+    ...sharedSourceErrors("Claude history", Object.keys(claudeHistory.historyBySource), CLAUDE_COMPONENT_MAP),
+    ...sharedSourceErrors("Claude summary", (claudeSummary.components || []).map((c) => c.name), CLAUDE_COMPONENT_MAP),
+    ...sharedSourceErrors("GitHub history", Object.keys(githubHistory.historyBySource), GITHUB_COMPONENT_MAP),
+    ...sharedSourceErrors("GitHub summary", (githubSummary.components || []).map((c) => c.name), GITHUB_COMPONENT_MAP),
+  ];
   if (validationErrors.length > 0) {
     console.error("Data validation failed:");
     for (const err of validationErrors) console.error(`  - ${err}`);

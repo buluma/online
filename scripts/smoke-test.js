@@ -12,6 +12,7 @@ import {
   liveOpenAIGroupStatus,
   openAIComponentGroups,
 } from './openai-groups.js';
+import { CLAUDE_COMPONENT_MAP, findSharedServices } from '../src/components.js';
 import {
   extractClaudeHistory,
   extractUptimeComponentCodes,
@@ -31,20 +32,6 @@ const CLAUDE_SERVICES = [
 
 const TRACKED_CLAUDE_SERVICES = ['Claude API', 'claude.ai', 'Claude Code'];
 const TRACKED_OPENAI_SERVICES = ['OpenAI APIs', 'ChatGPT', 'Codex'];
-
-const CLAUDE_COMPONENT_MAP = {
-  'claude.ai': 'claude.ai',
-  'Claude Console (platform.claude.com)': 'platform.claude.com',
-  'platform.claude.com (formerly console.anthropic.com)': 'platform.claude.com',
-  'Claude API (api.anthropic.com)': 'Claude API',
-  'Claude Code': 'Claude Code',
-  'Claude Cowork': 'Claude Cowork',
-  'Claude for Government': 'Claude for Government',
-  'Claude Platform on AWS': 'Claude API',
-  'Claude in Microsoft Foundry': 'Claude API',
-  'Claude Models on Google Cloud (Anthropic managed)': 'Claude API',
-  'Claude on Cloud Platforms': 'Claude API',
-};
 
 const STATUS_MAP = {
   operational: 'g',
@@ -185,9 +172,12 @@ async function main() {
   console.log('\n── Claude History Alignment ──');
   // Group provider components by mapped service name
   const componentsByService = new Map();
-  for (const componentName of (claudeSummary.components || []).map(component => component.name)) {
+  const claudeComponentNames = (claudeSummary.components || []).map(component => component.name);
+  assert(findSharedServices(claudeComponentNames, CLAUDE_COMPONENT_MAP).length === 0, 'each Claude service has one live source component');
+  for (const componentName of claudeComponentNames) {
+    // null in the map means known but deliberately untracked.
+    assert(componentName in CLAUDE_COMPONENT_MAP, `Claude component "${componentName}" is mapped`);
     const serviceName = CLAUDE_COMPONENT_MAP[componentName];
-    assert(Boolean(serviceName), `Claude component "${componentName}" is mapped`);
     if (!serviceName) continue;
     if (!componentsByService.has(serviceName)) componentsByService.set(serviceName, []);
     componentsByService.get(serviceName).push(componentName);

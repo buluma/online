@@ -41,12 +41,14 @@ src/
   config.js             scoring weights and constants
   styles.css            layout, theme, responsive styles
   data.js               offline fallback data (generated, see below)
+  components.js         provider component → service maps (shared by scripts and the page)
+  escape.js             HTML escaping for data inserted into the page
 public/
   data/status.json      live status (not in master; pulled from the data branch)
   og.png, favicon.svg   static assets
 scripts/
   fetch-status.js       fetches APIs, normalizes, writes status.json
-  openai-groups.js      maps OpenAI status components to tracked groups
+  openai-groups.js      assigns OpenAI incidents to tracked groups
   provider-status.js    parses provider pages and feeds
   refresh-seed.js       regenerates src/data.js from status.json
   smoke-test.js         validates status.json (--offline skips live checks)
@@ -66,7 +68,7 @@ scripts/
 
 `src/data.js` is the fallback shown when `status.json` and the browser cache are both unavailable. It is a snapshot and does not update itself. Refresh it occasionally with `npm run fetch && npm run seed`, then commit.
 
-If OpenAI adds a status component, the smoke test warns that it is unassigned. Add it to `OPENAI_COMPONENT_GROUPS` in `scripts/openai-groups.js`.
+If OpenAI adds a status component, the smoke test warns that it is unassigned. Add it to `OPENAI_COMPONENT_GROUPS` in `src/components.js`. Claude and GitHub components go in `CLAUDE_COMPONENT_MAP` and `GITHUB_COMPONENT_MAP` there; map a component to `null` to ignore it. Each service must have exactly one live source component, or the fetch fails.
 
 ## Running Locally
 
