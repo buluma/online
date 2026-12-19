@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-18T19:43:57.470Z",
-  "startDate": "09-20",
+  "updated": "2026-12-19T00:26:04.583Z",
+  "startDate": "09-21",
   "dates": [
-    "09-20",
     "09-21",
     "09-22",
     "09-23",
@@ -91,7 +90,8 @@
     "12-15",
     "12-16",
     "12-17",
-    "12-18"
+    "12-18",
+    "12-19"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -118,32 +118,32 @@
     "Copilot AI Model Providers": "g"
   },
   "claudeDaily": {
-    "Claude API": "ggoggggggygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggo",
-    "claude.ai": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggo",
-    "Claude Code": "ggoggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggo",
-    "platform.claude.com": "gggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggg",
-    "Claude Cowork": "ggoggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggo",
+    "Claude API": "goggggggygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggog",
+    "claude.ai": "goggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggog",
+    "Claude Code": "goggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggog",
+    "platform.claude.com": "ggggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggggg",
+    "Claude Cowork": "goggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggog",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
     "OpenAI APIs": "gggggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggygggg",
     "ChatGPT": "ggyygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyggyygyy",
-    "Codex": "gggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggg",
+    "Codex": "gggggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggy",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "ggggggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggggg",
-    "Git Operations": "gggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggggg",
-    "Actions": "gggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggg",
-    "Copilot": "ggggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggggg",
-    "Webhooks": "ggggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggggg",
-    "Issues": "gggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggggg",
-    "Pull Requests": "ygggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggggggg",
-    "Packages": "ggggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggggggg",
-    "Pages": "gggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggggggg",
+    "GitHub API": "ggyygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggggg",
+    "Git Operations": "ggggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggggggg",
+    "Actions": "ggggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggggggggg",
+    "Copilot": "gggggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggggggg",
+    "Webhooks": "gggggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygggggg",
+    "Issues": "ggggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggggggg",
+    "Pull Requests": "gggggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggggggg",
+    "Packages": "gggggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggggggg",
+    "Pages": "ggggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "gggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggggggg"
+    "Copilot AI Model Providers": "ggggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggggggg"
   },
   "uptime": {
     "claude.ai": 99.63,
@@ -171,6 +171,7 @@
   },
   "oaiIncidents": {
     "12-18": [
+      "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
       "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
       "Elevated errors with ChatGPT Work conversations"
     ],
@@ -1205,6 +1206,13 @@
   },
   "openaiDetails": {
     "OpenAI APIs": {
+      "12-18": {
+        "titles": [
+          "Issues with Codex reviews, ChatGPT Automations, and API webhooks"
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
+      },
       "12-15": {
         "titles": [
           "Elevated errors with Responses API background mode",
@@ -2392,13 +2400,6 @@
       }
     },
     "Pull Requests": {
-      "09-20": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Incident with Pull Requests"
-        ]
-      },
       "10-06": {
         "partialMinutes": 0,
         "majorMinutes": 0,
