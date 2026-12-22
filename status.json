@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-21T22:35:19.746Z",
-  "startDate": "09-23",
+  "updated": "2026-12-22T06:38:46.504Z",
+  "startDate": "09-24",
   "dates": [
-    "09-23",
     "09-24",
     "09-25",
     "09-26",
@@ -91,7 +90,8 @@
     "12-18",
     "12-19",
     "12-20",
-    "12-21"
+    "12-21",
+    "12-22"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -118,32 +118,32 @@
     "Copilot AI Model Providers": "g"
   },
   "claudeDaily": {
-    "Claude API": "ggggggygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggg",
-    "claude.ai": "ggggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyy",
-    "Claude Code": "ggggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggg",
-    "platform.claude.com": "ggggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggggggg",
-    "Claude Cowork": "ggggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggg",
+    "Claude API": "gggggygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggogggg",
+    "claude.ai": "gggggogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyyg",
+    "Claude Code": "gggggogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggogggg",
+    "platform.claude.com": "gggggygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggggggg",
+    "Claude Cowork": "gggggogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggogggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ggggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggygg",
-    "ChatGPT": "ygggggyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyggyygyyggg",
-    "Codex": "ggrgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggyggg",
+    "OpenAI APIs": "gggggyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggyggg",
+    "ChatGPT": "gggggyyggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyyygggg",
+    "Codex": "grgggygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggygggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "gggggggggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "ggggggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "yygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggggggg",
-    "Git Operations": "ggggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggggggggg",
-    "Actions": "ggggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggggggggggg",
-    "Copilot": "gggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggggggggg",
-    "Webhooks": "gggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygggggggg",
-    "Issues": "ggggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggggggggg",
-    "Pull Requests": "gggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggggggggg",
-    "Packages": "gggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggggggggg",
-    "Pages": "ggggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggggggggg",
+    "GitHub API": "ygggggggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggggggggg",
+    "Git Operations": "gggggggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggggggggg",
+    "Actions": "gggggggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggggggg",
+    "Copilot": "ggggggggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggggggggg",
+    "Webhooks": "ggggggggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggggggggg",
+    "Issues": "gggggggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggggggggg",
+    "Pull Requests": "ggggggggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggggggggggg",
+    "Packages": "ggggggggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggggggggggg",
+    "Pages": "gggggggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggggggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ggggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggggggggg"
+    "Copilot AI Model Providers": "gggggggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggggggggggg"
   },
   "uptime": {
     "claude.ai": 99.65,
@@ -357,10 +357,6 @@
     ],
     "09-25": [
       "Issues with Codex"
-    ],
-    "09-23": [
-      "Mobile users unable to see Work Mode and the Model Picker",
-      "Elevated Error Rates for ChatGPT across Plus and Pro plans."
     ]
   },
   "githubIncidents": {
@@ -1391,13 +1387,6 @@
         "partialMinutes": 0,
         "majorMinutes": 0
       },
-      "09-23": {
-        "titles": [
-          "Mobile users unable to see Work Mode and the Model Picker"
-        ],
-        "partialMinutes": 0,
-        "majorMinutes": 0
-      },
       "10-20": {
         "titles": [],
         "partialMinutes": 60,
@@ -1731,14 +1720,6 @@
         ],
         "partialMinutes": 0,
         "majorMinutes": 0
-      },
-      "09-23": {
-        "titles": [
-          "Mobile users unable to see Work Mode and the Model Picker",
-          "Elevated Error Rates for ChatGPT across Plus and Pro plans."
-        ],
-        "partialMinutes": 0,
-        "majorMinutes": 0
       }
     },
     "Codex": {
@@ -1837,13 +1818,6 @@
         "partialMinutes": 0,
         "majorMinutes": 56
       },
-      "09-23": {
-        "titles": [
-          "Mobile users unable to see Work Mode and the Model Picker"
-        ],
-        "partialMinutes": 0,
-        "majorMinutes": 0
-      },
       "10-20": {
         "titles": [],
         "partialMinutes": 60,
@@ -1884,13 +1858,6 @@
   },
   "githubDetails": {
     "GitHub API": {
-      "09-23": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Incident across several services"
-        ]
-      },
       "09-24": {
         "partialMinutes": 0,
         "majorMinutes": 0,
