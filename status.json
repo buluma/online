@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:37:16.373Z",
+  "updated": "2026-12-27T13:06:05.217Z",
   "startDate": "09-29",
   "dates": [
     "09-29",
@@ -97,8 +97,8 @@
     "claude.ai": "g",
     "platform.claude.com": "g",
     "Claude API": "g",
-    "Claude Code": "g",
-    "Claude Cowork": "g",
+    "Claude Code": "y",
+    "Claude Cowork": "y",
     "Claude for Government": "g",
     "OpenAI APIs": "g",
     "ChatGPT": "g",
@@ -120,17 +120,17 @@
   "claudeDaily": {
     "Claude API": "ygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggg",
     "claude.ai": "ogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyygggggg",
-    "Claude Code": "ogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggg",
+    "Claude Code": "ogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggy",
     "platform.claude.com": "ygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggggggggggggg",
-    "Claude Cowork": "ogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggg",
+    "Claude Cowork": "ogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggy",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "gyygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggyggggggg",
-    "ChatGPT": "gyyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyggyygyygggggggg",
-    "Codex": "gygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggygggggggg",
+    "OpenAI APIs": "yygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggygggggggg",
+    "ChatGPT": "yyggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyygyyggggggggg",
+    "Codex": "ygggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggyggggggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "ggggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "gggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
     "GitHub API": "gggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggggggggggggg",
@@ -948,6 +948,13 @@
         "events": [
           "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
         ]
+      },
+      "12-27": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Some Claude Code on the web and Claude Cowork sessions unresponsive"
+        ]
       }
     },
     "platform.claude.com": {
@@ -1183,6 +1190,13 @@
         "majorMinutes": 0,
         "events": [
           "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
+        ]
+      },
+      "12-27": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Some Claude Code on the web and Claude Cowork sessions unresponsive"
         ]
       }
     },
