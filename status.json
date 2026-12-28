@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-27T19:41:48.209Z",
-  "startDate": "09-29",
+  "updated": "2026-12-28T01:00:11.126Z",
+  "startDate": "09-30",
   "dates": [
-    "09-29",
     "09-30",
     "10-01",
     "10-02",
@@ -91,7 +90,8 @@
     "12-24",
     "12-25",
     "12-26",
-    "12-27"
+    "12-27",
+    "12-28"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -118,11 +118,11 @@
     "Copilot AI Model Providers": "g"
   },
   "claudeDaily": {
-    "Claude API": "ygygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggg",
-    "claude.ai": "ogggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyygggggg",
-    "Claude Code": "ogggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggy",
-    "platform.claude.com": "ygygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggggggggggggg",
-    "Claude Cowork": "ogggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggy",
+    "Claude API": "gygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggogggggggggg",
+    "claude.ai": "gggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyyggggggg",
+    "Claude Code": "gggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggyg",
+    "platform.claude.com": "gygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggggggggggggg",
+    "Claude Cowork": "gggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggyg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
@@ -133,24 +133,24 @@
     "FedRAMP": "gggyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggggggggggggg",
-    "Git Operations": "ggggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggggggggggggggg",
-    "Actions": "ggygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggggggggggggggggg",
-    "Copilot": "gggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggggggggggggggg",
-    "Webhooks": "gggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygggggggggggggg",
-    "Issues": "ggggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggggggggggggggg",
-    "Pull Requests": "gggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggggggggggggggg",
-    "Packages": "gggggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggggggggggggggg",
-    "Pages": "ggggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggggggggggggggg",
+    "GitHub API": "ggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggggggggggggggg",
+    "Git Operations": "gggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggggggggggggggg",
+    "Actions": "gygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggggggggggggg",
+    "Copilot": "ggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggggggggggggggg",
+    "Webhooks": "ggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggggggggggggggg",
+    "Issues": "gggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggggggggggggggg",
+    "Pull Requests": "ggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggggggggggggggggg",
+    "Packages": "ggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggggggggggggggggg",
+    "Pages": "gggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggggggggggggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ggggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggggggggggggggg"
+    "Copilot AI Model Providers": "gggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggggggggggggggggg"
   },
   "uptime": {
-    "claude.ai": 99.65,
+    "claude.ai": 99.66,
     "platform.claude.com": 99.85,
     "Claude API": 99.84,
-    "Claude Code": 99.81,
-    "Claude Cowork": 99.86,
+    "Claude Code": 99.82,
+    "Claude Cowork": 99.87,
     "Claude for Government": 100,
     "OpenAI APIs": 99.92,
     "ChatGPT": 99.35,
@@ -390,7 +390,6 @@
     ]
   },
   "claudeMinutes": {
-    "09-29": 100,
     "10-05": 48,
     "10-06": 57,
     "10-23": 51,
@@ -409,13 +408,6 @@
   },
   "claudeDetails": {
     "Claude API": {
-      "09-29": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API"
-        ]
-      },
       "10-01": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -548,13 +540,6 @@
       }
     },
     "claude.ai": {
-      "09-29": {
-        "partialMinutes": 50,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API"
-        ]
-      },
       "10-05": {
         "partialMinutes": 16,
         "majorMinutes": 0,
@@ -810,13 +795,6 @@
       }
     },
     "Claude Code": {
-      "09-29": {
-        "partialMinutes": 50,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API"
-        ]
-      },
       "10-05": {
         "partialMinutes": 16,
         "majorMinutes": 0,
@@ -958,13 +936,6 @@
       }
     },
     "platform.claude.com": {
-      "09-29": {
-        "partialMinutes": 0,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API"
-        ]
-      },
       "10-01": {
         "partialMinutes": 0,
         "majorMinutes": 0,
@@ -1038,13 +1009,6 @@
       }
     },
     "Claude Cowork": {
-      "09-29": {
-        "partialMinutes": 50,
-        "majorMinutes": 0,
-        "events": [
-          "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API"
-        ]
-      },
       "10-05": {
         "partialMinutes": 16,
         "majorMinutes": 0,
