@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-28T22:22:05.577Z",
-  "startDate": "09-30",
+  "updated": "2026-12-29T06:59:08.281Z",
+  "startDate": "10-01",
   "dates": [
-    "09-30",
     "10-01",
     "10-02",
     "10-03",
@@ -91,7 +90,8 @@
     "12-25",
     "12-26",
     "12-27",
-    "12-28"
+    "12-28",
+    "12-29"
   ],
   "currentStatus": {
     "claude.ai": "g",
@@ -118,32 +118,32 @@
     "Copilot AI Model Providers": "g"
   },
   "claudeDaily": {
-    "Claude API": "gygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggogggggggggg",
-    "claude.ai": "gggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyyggggggg",
-    "Claude Code": "gggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggyg",
-    "platform.claude.com": "gygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggggggggggggg",
-    "Claude Cowork": "gggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggyg",
+    "Claude API": "ygggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggggg",
+    "claude.ai": "ggggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyygggggggg",
+    "Claude Code": "ggggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggygg",
+    "platform.claude.com": "ygggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggggggggggggggg",
+    "Claude Cowork": "ggggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggygg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "ygggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggyggggggggg",
-    "ChatGPT": "yggggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyygyygggggggggg",
-    "Codex": "gggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggygggggggggg",
+    "OpenAI APIs": "gggggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggygggggggggg",
+    "ChatGPT": "ggggyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyyyggggggggggg",
+    "Codex": "ggggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggyggggggggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "ggyggygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "gyggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "ggggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggggggggggggggg",
-    "Git Operations": "gggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggggggggggggggg",
-    "Actions": "gygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggggggggggggg",
-    "Copilot": "ggggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggggggggggggggg",
-    "Webhooks": "ggggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggggggggggggggg",
-    "Issues": "gggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggggggggggggggg",
-    "Pull Requests": "ggggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggggggggggggggggg",
-    "Packages": "ggggggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggggggggggggggggg",
-    "Pages": "gggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggggggggggggggggg",
+    "GitHub API": "gggggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggggggggggggggg",
+    "Git Operations": "ggggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggggggggggggggggg",
+    "Actions": "ygggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggyggggggggggggggggggg",
+    "Copilot": "gggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggggggggggggggggg",
+    "Webhooks": "gggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygggggggggggggggg",
+    "Issues": "ggggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggggggggggggggggg",
+    "Pull Requests": "gggggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggggggggggggggggg",
+    "Packages": "gggggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggggggggggggggggg",
+    "Pages": "ggggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggggggggggggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "gggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggggggggggggggggg"
+    "Copilot AI Model Providers": "ggggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggggggggggggggggg"
   },
   "uptime": {
     "claude.ai": 99.66,
@@ -340,7 +340,6 @@
       "Computer Use Is Experiencing Issues",
       "Errors processing large PDFs in the Responses API",
       "Elevated error rates in ChatGPT Go conversations",
-      "Elevated errors across ChatGPT, Codex, and the API including the Agents API",
       "Elevated errors affecting multiple products including ChatGPT (conversations), Image generations, Spaces and Pages, API rehydration, and Dots.",
       "Elevated Work Mode errors",
       "Elevated errors in API Platform login and administration APIs.",
@@ -350,10 +349,6 @@
     "10-01": [
       "Elevated errors in ChatGPT Space Pages",
       "Issues with login, signup, and ads"
-    ],
-    "09-30": [
-      "Elevated latency for some API requests",
-      "Elevated error rates for ChatGPT Pro and Plus users"
     ]
   },
   "githubIncidents": {
@@ -1335,8 +1330,7 @@
       },
       "10-06": {
         "titles": [
-          "Errors processing large PDFs in the Responses API",
-          "Elevated errors across ChatGPT, Codex, and the API including the Agents API"
+          "Errors processing large PDFs in the Responses API"
         ],
         "partialMinutes": 0,
         "majorMinutes": 0
@@ -1344,13 +1338,6 @@
       "10-01": {
         "titles": [
           "Issues with login, signup, and ads"
-        ],
-        "partialMinutes": 0,
-        "majorMinutes": 0
-      },
-      "09-30": {
-        "titles": [
-          "Elevated latency for some API requests"
         ],
         "partialMinutes": 0,
         "majorMinutes": 0
@@ -1665,7 +1652,6 @@
         "titles": [
           "Computer Use Is Experiencing Issues",
           "Elevated error rates in ChatGPT Go conversations",
-          "Elevated errors across ChatGPT, Codex, and the API including the Agents API",
           "Elevated errors affecting multiple products including ChatGPT (conversations), Image generations, Spaces and Pages, API rehydration, and Dots.",
           "Elevated Work Mode errors",
           "Elevated errors in API Platform login and administration APIs.",
@@ -1680,13 +1666,6 @@
           "Issues with login, signup, and ads"
         ],
         "partialMinutes": 53,
-        "majorMinutes": 0
-      },
-      "09-30": {
-        "titles": [
-          "Elevated error rates for ChatGPT Pro and Plus users"
-        ],
-        "partialMinutes": 0,
         "majorMinutes": 0
       }
     },
@@ -1772,7 +1751,6 @@
       },
       "10-06": {
         "titles": [
-          "Elevated errors across ChatGPT, Codex, and the API including the Agents API",
           "Elevated Work Mode errors",
           "Elevated error rates in Codex Cloud"
         ],
