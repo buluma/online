@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:11:01.992Z",
+  "updated": "2026-12-30T14:12:32.757Z",
   "startDate": "10-02",
   "dates": [
     "10-02",
@@ -110,7 +110,7 @@
     "GitHub API": "g",
     "Issues": "g",
     "Pull Requests": "g",
-    "Actions": "g",
+    "Actions": "y",
     "Packages": "g",
     "Pages": "g",
     "Copilot": "g",
@@ -135,7 +135,7 @@
   "githubDaily": {
     "GitHub API": "ggggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggggggggggggggggg",
     "Git Operations": "gggggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggggggggggggggggg",
-    "Actions": "gggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggggggggggggggg",
+    "Actions": "gggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggggggggggggggy",
     "Copilot": "ggggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggggggggggggggggg",
     "Webhooks": "ggggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggggggggggggggggg",
     "Issues": "gggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggggggggggggggggg",
@@ -2019,6 +2019,13 @@
         "majorMinutes": 0,
         "events": [
           "Disruption with some GitHub services"
+        ]
+      },
+      "12-30": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Delays in Actions runner group updates"
         ]
       }
     },
