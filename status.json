@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-31T21:21:42.679Z",
-  "startDate": "10-03",
+  "updated": "2027-01-01T06:44:23.768Z",
+  "startDate": "10-04",
   "dates": [
-    "10-03",
     "10-04",
     "10-05",
     "10-06",
@@ -91,10 +90,11 @@
     "12-28",
     "12-29",
     "12-30",
-    "12-31"
+    "12-31",
+    "01-01"
   ],
   "currentStatus": {
-    "claude.ai": "y",
+    "claude.ai": "g",
     "platform.claude.com": "g",
     "Claude API": "g",
     "Claude Code": "g",
@@ -118,32 +118,32 @@
     "Copilot AI Model Providers": "g"
   },
   "claudeDaily": {
-    "Claude API": "ggooggggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggggggg",
-    "claude.ai": "ggooggggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyygggggggggy",
-    "Claude Code": "ggooggggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggygggg",
-    "platform.claude.com": "ggggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggyggggggggggggggggggggggggggggg",
-    "Claude Cowork": "ggooggggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggygggg",
+    "Claude API": "googgggggggggggggygroogogggggggggggyggggoggoggogggooggogggggggggrgggoggggggogggggggggggggg",
+    "claude.ai": "googgggggggggggggyyroogoyggggggggggygggyryyyoyogggooyyoyyygyggggrgygoggggggoyyygggggggggyy",
+    "Claude Code": "googgggggggggggggygroogoyggggggggggyggggoggoggogggooggogggggggggrgggoggggggoggggggggyggggg",
+    "platform.claude.com": "gggoyyyyyyggggggggggggggggggggggggggggggoggggggggggggggggggygggggggggggggggggggggggggggggg",
+    "Claude Cowork": "googgggggggggggggyyroogoyggggggggggygggyyggoggogggooggogggggggggrgggoggggggoggggggggyggggg",
     "Claude for Government": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "openaiDaily": {
-    "OpenAI APIs": "gggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggygggggggggggg",
-    "ChatGPT": "ggyyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyyyggyyggyygyyggggggggggggg",
-    "Codex": "ggggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggyggggggggggggg",
+    "OpenAI APIs": "ggggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggyggggggggggggg",
+    "ChatGPT": "gyyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyyygggggggggggggg",
+    "Codex": "gggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggygggggggggggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "FedRAMP": "ggygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+    "FedRAMP": "gygygggggggggggggygggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
   },
   "githubDaily": {
-    "GitHub API": "gggggggggggggggggggyyggygggggggyygggyggggggggggggggggygggggggggggggggggggggggggggggggggggg",
-    "Git Operations": "ggggrggggggggggggggggggggggggggyyyyggggggggggggggggggogggggggggggggggggggggggggggggggggggg",
-    "Actions": "ggrgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggggggggggggggyy",
-    "Copilot": "gggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggyggggggggggggggggggggg",
-    "Webhooks": "gggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggygggggggggggggggggg",
-    "Issues": "ggggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrggggggggggggggggggggg",
-    "Pull Requests": "gggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrggggggggggggggggggggg",
-    "Packages": "gggggggggggggggggggyyggggggggggggggggggggggggggggggggogggggggggggggggggggggggggggggggggggg",
-    "Pages": "ggygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggygggggggggggggggggggggggg",
+    "GitHub API": "ggggggggggggggggggyyggygggggggyygggyggggggggggggggggyggggggggggggggggggggggggggggggggggggg",
+    "Git Operations": "gggrggggggggggggggggggggggggggyyyyggggggggggggggggggoggggggggggggggggggggggggggggggggggggg",
+    "Actions": "grgrggggyggggggygyyyggygggyggggoyyggrorggggyggggggggogggyggrgyggrggygggggggggggggggggggyyg",
+    "Copilot": "ggggggggggggggggggggggggygggggygggggoyrggggggggggggggggggggggggggggygggggggggggggggggggggg",
+    "Webhooks": "ggyrgggggggggggygyggggggggyggggyggggogyyggggggggggggyggggggyggggggggggyggggggggggggggggggg",
+    "Issues": "gggyggggygggggggggyyggygggygggyyyyggggggggggggggggggrggggggygggggggrgggggggggggggggggggggg",
+    "Pull Requests": "ggyrggggyggggggggyyyggyggggggggogggggrggoggyggggggggrggggggygggggggrgggggggggggggggggggggg",
+    "Packages": "ggggggggggggggggggyyggggggggggggggggggggggggggggggggoggggggggggggggggggggggggggggggggggggg",
+    "Pages": "gygggggggggggggyggggggggggyggggyyyggygrgggggggggggggogggggggggggyggggggggggggggggggggggggg",
     "Codespaces": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
-    "Copilot AI Model Providers": "ggggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrgggggggggggggggggggggggggggg"
+    "Copilot AI Model Providers": "gggggggggggggggggggyyggggggggyggggggoyggyggggyyggggyyggggggyrggggggggggggggggggggggggggggg"
   },
   "uptime": {
     "claude.ai": 99.66,
@@ -170,6 +170,9 @@
     "Copilot AI Model Providers": 99.98
   },
   "oaiIncidents": {
+    "12-31": [
+      "Elevated errors with ChatGPT Work and Projects"
+    ],
     "12-20": [
       "Elevated errors and latency across several APIs"
     ],
@@ -783,6 +786,13 @@
         "events": [
           "Some purchases in the Claude iOS app failed or were delayed"
         ]
+      },
+      "01-01": {
+        "partialMinutes": 0,
+        "majorMinutes": 0,
+        "events": [
+          "Some purchases in the Claude iOS app failed or were delayed"
+        ]
       }
     },
     "Claude Code": {
@@ -1341,6 +1351,13 @@
       }
     },
     "ChatGPT": {
+      "12-31": {
+        "titles": [
+          "Elevated errors with ChatGPT Work and Projects"
+        ],
+        "partialMinutes": 0,
+        "majorMinutes": 0
+      },
       "12-18": {
         "titles": [
           "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
