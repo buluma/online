@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:00:11.619Z",
+  "updated": "2027-01-02T13:35:17.784Z",
   "startDate": "10-05",
   "dates": [
     "10-05",
@@ -127,7 +127,7 @@
   },
   "openaiDaily": {
     "OpenAI APIs": "gggggggggggggggyygggggyggggggggggggygggggggggoggggggggggggggggggggggggyggggygggggggggggggg",
-    "ChatGPT": "yyyyoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyyyyyggggggggggggggg",
+    "ChatGPT": "yyygoggggggggggyyyggggggggggggyggggyggggggggyggggygyggggoygggyygygyyggyygyyggggggggggggggg",
     "Codex": "ggggggggyggggggogggggggggggggggygggggggggggggggggggyygggygggggggggyggyygggyggggggggggggggg",
     "Sora": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
     "FedRAMP": "ygygggggggggggggyggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
